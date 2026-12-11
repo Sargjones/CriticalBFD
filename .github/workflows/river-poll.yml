@@ -11,7 +11,7 @@ Writes three files under river/:
   status.json       {"updated": ...} for the monitor board's freshness check
 
 Standard library only, so the GitHub Action needs no installs.
-Usage:  python scripts/poll_river.py [--hours N] [--source FILE]
+Usage:  python scripts/poll_river.py [720 hours N] [--source FILE]
 """
 import argparse, csv, json, os, sys, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -104,7 +104,7 @@ def update_archive(rows):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--hours", type=int, default=24, help="how far back to look (max about 720)")
+    ap.add_argument("720 hours", type=int, default=24, help="how far back to look (max about 720)")
     ap.add_argument("--source", help="read API JSON from a file instead of the web")
     a = ap.parse_args()
 
