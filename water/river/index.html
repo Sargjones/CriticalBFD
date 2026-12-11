@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Grand River at Brantford — CriticalBFD</title>
+<meta name="description" content="Live flow of the Grand River at Brantford against GRCA flood thresholds, the seven-day trend, and why the river is Brantford's most critical piece of infrastructure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.riverhero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start;margin-bottom:2rem}
+.reading{border-left:4px solid var(--river);padding:.25rem 0 .25rem 1rem;margin:0 0 1.5rem}
+.reading .flow{font:600 3.2rem/1 var(--display)}
+.reading .flow small{font-size:1.2rem;font-weight:500;color:var(--muted);margin-left:.3rem}
+.reading .state{font-weight:600;margin:.4rem 0 .15rem}
+.reading .meta{font-size:.9rem;color:var(--muted)}
+.note{font-size:.9rem;color:var(--muted);max-width:44ch}
+.gauge{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1.25rem 1rem 1rem;margin:0}
+.gauge h2{font:600 1.35rem/1.1 var(--display);margin:0 0 .25rem}
+.gauge p{margin:0 0 .75rem;font-size:.9rem;color:var(--muted)}
+#ladder{width:100%;height:auto;display:block}
+#ladder text{font-family:var(--body);fill:var(--ink)}
+#ladder .lbl{font-size:12.5px} #ladder .val{font-size:12.5px;font-weight:600}
+#ladder .tick{stroke:var(--rule)} #ladder .th{stroke:var(--muted);stroke-dasharray:3 3}
+#ladder .th.hot{stroke:var(--flood);stroke-dasharray:none}
+#river-trend svg{width:100%;height:200px;display:block;overflow:visible}
+#river-trend .rt-src{font-size:.85rem;color:var(--muted);margin-top:.6rem}
+#river-trend .rt-axis{font-size:11px;fill:currentColor;opacity:.65}
+#river-trend .rt-grid{stroke:currentColor;opacity:.12}
+#river-trend .rt-ref{stroke:var(--flood);stroke-dasharray:4 4;opacity:.8}
+.history{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;max-width:none}
+.history div{border-top:3px solid var(--river);padding-top:.75rem}
+.history strong{display:block;font:700 2.2rem/1 var(--display);margin-bottom:.35rem}
+.history p{margin:0;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:no-preference){#marker{transition:transform .9s cubic-bezier(.2,.7,.2,1)}}
+@media (max-width:860px){.riverhero{grid-template-columns:1fr;gap:2rem}.history{grid-template-columns:1fr;gap:1.5rem}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="mark" href="/">Critical<span>BFD</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/water/" aria-current="page">Water</a></li>
+        <li><a href="/#monitors">Monitors</a></li>
+        <li><a href="/#brief">Weekly brief</a></li>
+        <li><a href="https://criticalto.ca">CriticalTO</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="crumbs"><a href="/water/">The water journey</a> · Stage 1 of 7</p>
+  <h1 class="page">The Grand River</h1>
+  <p class="dek">Brantford's only source of drinking water, and its biggest flood risk. Live flow at the city gauge, updated hourly.</p>
+
+  <div class="riverhero">
+    <div>
+      <div class="reading" aria-live="polite">
+        <div class="flow" id="flow">—<small>m³/s</small></div>
+        <div class="state" id="state">Loading the Grand River at Brantford…</div>
+        <div class="meta" id="meta">Water Survey of Canada gauge 02GB001</div>
+      </div>
+      <p><span class="pill river-pill">Checking</span></p>
+      <p class="note">Readings are provisional and update hourly. For flood warnings, follow the <a href="https://www.grandriver.ca">Grand River Conservation Authority</a> and the <a href="https://www.brantford.ca">City of Brantford</a>.</p>
+    </div>
+    <figure class="gauge" aria-labelledby="gauge-title">
+      <h2 id="gauge-title">Grand River at Brantford</h2>
+      <p>Current flow against GRCA's critical-flow markers for this gauge. Log scale.</p>
+      <svg id="ladder" viewBox="0 0 420 460" role="img" aria-label="Flow gauge showing current Grand River flow at Brantford against flood thresholds"></svg>
+    </figure>
+  </div>
+
+<div class="stage">
+ <div>
+  <section id="river-trend">
+    <h2>Last 7 days</h2>
+    <p id="rt-meta">Loading the hourly log…</p>
+    <svg id="rt-chart" viewBox="0 0 640 200" role="img" aria-labelledby="rt-title rt-desc" preserveAspectRatio="none">
+      <title id="rt-title">Grand River flow at Brantford, last 7 days</title>
+      <desc id="rt-desc">Hourly flow readings from Water Survey of Canada gauge 02GB001.</desc>
+    </svg>
+    <p class="rt-src">Hourly readings from gauge 02GB001, logged by CriticalBFD. Provisional data. <a href="/river/history.json">Raw data</a></p>
+  </section>
+  <section>
+    <h2>What it is</h2>
+    <p>The Grand River supplies all of Brantford's municipal water. The treatment plant draws it through the Holmedale Canal. The same river also carries the treated wastewater of the cities upstream, which is why upstream incidents matter here.</p>
+  </section>
+  <section>
+    <h2>Why the river comes first</h2>
+    <p>In February 2018 an ice jam in the Tutela Heights area backed the Grand River up through the city. It is the clearest recent case of a single system failure cascading across roads, homes and services in Brantford.</p>
+    <div class="history">
+      <div><strong>3,000 m³/s</strong><p>Peak flow on February 21, 2018, faster than the historic 1974 flood.</p></div>
+      <div><strong>2,200 homes</strong><p>Under evacuation order as water rose behind the ice jam.</p></div>
+      <div><strong>400 m³/s</strong><p>The flow at which the river leaves its banks and low-lying areas flood.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>What it costs</h2>
+    <table class="costs">
+      <thead><tr><th scope="col">Cost</th><th scope="col">What's known</th></tr></thead>
+      <tbody>
+      <tr><td>Build</td><td>The river is natural, but the intake, the Holmedale Canal and the city's dikes are built assets. Their costs will be added from City and GRCA documents.</td></tr>
+      <tr><td>Operate and maintain</td><td>Source water protection and flood management are shared by the City, the GRCA and the province.</td></tr>
+      <tr><td>Staff</td><td>Not published. GRCA flood operations and City staff costs to be estimated.</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://wateroffice.ec.gc.ca/report/real_time_e.html?stn=02GB001">Water Survey of Canada: station 02GB001, Grand River at Brantford</a></li>
+      <li><a href="https://www.grandriver.ca/our-watershed/river-data/river-and-stream-flows/lower-grand-flows/">GRCA: Lower Grand critical flows</a></li>
+      <li><a href="https://www.brantford.ca/living-here/utilities-and-water/water-quality/commonly-asked-questions/">City of Brantford: Water quality, commonly asked questions</a></li>
+      <li><a href="https://www.sourcewater.ca/media/xgplb0fx/grspa_ar_ch14brantford_v10.pdf">Grand River Source Protection: Assessment report, Chapter 14, City of Brantford</a></li>
+    </ul>
+    <p class="updated">Page last updated <time datetime="2026-12-11">December 11, 2026</time>.</p>
+  </section>
+ </div>
+  <aside class="facts">
+    <h2>At a glance</h2>
+    <dl>
+      <dt>Gauge</dt><dd>02GB001, Grand River at Brantford</dd>
+      <dt>Water at the banks</dt><dd>400 m³/s</dd>
+      <dt>Dike capacity</dt><dd>3,400 m³/s</dd>
+      <dt>Feb 2018 peak</dt><dd>3,000 m³/s</dd>
+    </dl>
+  </aside>
+</div>
+
+  <nav class="stepper" aria-label="Water journey">
+    <a class="prev" href="/water/"><small>←</small>The water journey</a>
+    <a class="next" href="/water/treatment/"><small>Stage 2 →</small>Treatment plant</a>
+  </nav>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>CriticalBFD</strong> is an independent civic-technology project, part of the <a href="https://criticalto.ca">CriticalTO</a> network. It is not affiliated with the City of Brantford, the County of Brant, GRCA or GrandBridge Energy.</p>
+    <p>Figures are drawn from public documents and may lag the City's own records. River data is provisional. Do not use this site for decisions about personal or public safety. In an emergency, call 911.</p>
+  </div>
+</footer>
+<script src="/assets/river.js"></script>
+<script>
+(function(){
+  var svg=document.getElementById('rt-chart'), meta=document.getElementById('rt-meta');
+  var NS='http://www.w3.org/2000/svg', W=640, H=200, L=44, R=8, T=10, B=24;
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  fetch('/river/history.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+    var since=Date.now()-7*864e5;
+    var pts=d.readings.filter(function(p){return Date.parse(p.time)>=since&&p.flow_m3s!=null;});
+    if(pts.length<2){meta.textContent='The hourly log has just started. The trend will fill in over the next few days.';return;}
+    var xs=pts.map(function(p){return Date.parse(p.time);}), ys=pts.map(function(p){return p.flow_m3s;});
+    var x0=xs[0], x1=xs[xs.length-1], ymax=Math.max.apply(null,ys), ymin=Math.min.apply(null,ys);
+    var showBanks=ymax>200, raw=Math.max(ymax*1.15, showBanks?440:0, 1);
+    var mag=Math.pow(10,Math.floor(Math.log10(raw))), top=[1,2,2.5,5,10].map(function(m){return m*mag;}).filter(function(v){return v>=raw;})[0];
+    function X(t){return L+(t-x0)/(x1-x0||1)*(W-L-R);} function Y(v){return T+(1-v/top)*(H-T-B);}
+    [0,.5,1].forEach(function(f){var v=top*f, y=Y(v);
+      svg.appendChild(el('line',{x1:L,x2:W-R,y1:y,y2:y,'class':'rt-grid'}));
+      var t=el('text',{x:L-6,y:y+4,'text-anchor':'end','class':'rt-axis'}); t.textContent=Math.round(v); svg.appendChild(t);});
+    if(showBanks){var yb=Y(400); svg.appendChild(el('line',{x1:L,x2:W-R,y1:yb,y2:yb,'class':'rt-ref'}));
+      var tb=el('text',{x:L+6,y:yb-5,'text-anchor':'start','class':'rt-axis'}); tb.textContent='400: water at the banks'; svg.appendChild(tb);}
+    var line='', area='M'+X(xs[0])+' '+Y(0);
+    pts.forEach(function(p,i){var c=X(xs[i])+' '+Y(ys[i]); line+=(i?'L':'M')+c; area+='L'+c;});
+    area+='L'+X(x1)+' '+Y(0)+'Z';
+    svg.appendChild(el('path',{d:area,fill:'var(--river)',opacity:.12}));
+    svg.appendChild(el('path',{d:line,fill:'none',stroke:'var(--river)','stroke-width':2,'vector-effect':'non-scaling-stroke'}));
+    [x0,x1].forEach(function(t,i){var tx=el('text',{x:i?W-R:L,y:H-6,'text-anchor':i?'end':'start','class':'rt-axis'});
+      tx.textContent=new Date(t).toLocaleDateString('en-CA',{month:'short',day:'numeric'}); svg.appendChild(tx);});
+    function f(v){return v.toLocaleString('en-CA',{maximumFractionDigits:v<100?1:0});}
+    meta.textContent='Now '+f(ys[ys.length-1])+' m³/s. Seven-day range '+f(ymin)+' to '+f(ymax)+' m³/s.';
+  }).catch(function(){meta.textContent='The hourly log isn’t available yet. The trend will appear once the river logger is running.';});
+})();
+</script>
+</body>
+</html>

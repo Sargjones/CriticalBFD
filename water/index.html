@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The water journey — CriticalBFD</title>
+<meta name="description" content="Follow Brantford's water from the Grand River through treatment, storage, pipes, homes and businesses, wastewater treatment and back to the river.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="mark" href="/">Critical<span>BFD</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/water/" aria-current="page">Water</a></li>
+        <li><a href="/#monitors">Monitors</a></li>
+        <li><a href="/#brief">Weekly brief</a></li>
+        <li><a href="https://criticalto.ca">CriticalTO</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="crumbs"><a href="/">CriticalBFD</a> · Water</p>
+  <h1 class="page">The water journey</h1>
+  <p class="dek">Every litre Brantford uses comes from the Grand River and goes back to it. Follow it through seven stages, with what each one costs and what to watch.</p>
+
+  <ol class="journey">
+    <li><a class="tile" href="/water/river/">
+      <span class="num">Stage 1</span>
+      <h2>The Grand River</h2>
+      <p>Brantford's only source of drinking water. Live flow at the city gauge, against flood thresholds.</p>
+      <span class="key"><span id="tile-river-line">Loading live flow…</span></span>
+      <span class="pill river-pill">Checking</span>
+    </a></li>
+    <li><a class="tile" href="/water/treatment/">
+      <span class="num">Stage 2</span>
+      <h2>Holmedale treatment plant</h2>
+      <p>Where river water from the Holmedale Canal is cleaned, tested and pumped into the city.</p>
+      <span class="key">Capacity: enough until 2031, per the City</span>
+      <span class="pill doc">From City documents</span>
+    </a></li>
+    <li><a class="tile" href="/water/storage/">
+      <span class="num">Stage 3</span>
+      <h2>Reservoirs and towers</h2>
+      <p>Stored treated water that keeps pressure steady and covers peak demand and firefighting.</p>
+      <span class="key">New elevated tank planned on King George Road</span>
+      <span class="pill doc">From City documents</span>
+    </a></li>
+    <li><a class="tile" href="/water/distribution/">
+      <span class="num">Stage 4</span>
+      <h2>Watermains and pumping</h2>
+      <p>The underground network and pumping stations that carry water to every street.</p>
+      <span class="key">Tender tracking coming soon</span>
+      <span class="pill build">In development</span>
+    </a></li>
+    <li><a class="tile" href="/water/use/">
+      <span class="num">Stage 5</span>
+      <h2>Homes and businesses</h2>
+      <p>Who uses the water: households, and industrial, commercial and institutional customers.</p>
+      <span class="key">Residential vs. business split: not yet public</span>
+      <span class="pill build">In development</span>
+    </a></li>
+    <li><a class="tile" href="/water/wastewater/">
+      <span class="num">Stage 6</span>
+      <h2>Wastewater treatment</h2>
+      <p>Used water collected through the sewers and treated at the Mohawk Street plant.</p>
+      <span class="key">GRCA Gold Recognition, 2021 and 2024</span>
+      <span class="pill doc">From City documents</span>
+    </a></li>
+    <li><a class="tile loop" href="/water/downstream/">
+      <span class="num">Stage 7</span>
+      <h2>Back to the Grand</h2>
+      <p>What Brantford returns to the river, and what that means for communities below the city.</p>
+      <span class="key">5 cities treat ~90% of the watershed's wastewater</span>
+      <span class="pill doc">From GRCA reports</span>
+    </a></li>
+  </ol>
+  <p class="loopnote">Stage 7 closes the loop: the river Brantford returns its water to is the same river that supplies the communities below it.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>CriticalBFD</strong> is an independent civic-technology project, part of the <a href="https://criticalto.ca">CriticalTO</a> network. It is not affiliated with the City of Brantford, the County of Brant, GRCA or GrandBridge Energy.</p>
+    <p>Figures are drawn from public documents and may lag the City's own records. River data is provisional. Do not use this site for decisions about personal or public safety. In an emergency, call 911.</p>
+  </div>
+</footer>
+<script>document.getElementById("tile-river-line").id="river-line";</script>
+<script src="/assets/river.js"></script>
+</body>
+</html>
