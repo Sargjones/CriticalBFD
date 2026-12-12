@@ -84,6 +84,21 @@ aside.facts dd{margin:0 0 .8rem;font-weight:600}
 .stepper small{display:block;font:500 .85rem var(--body);color:var(--muted)}
 .stepper .next{text-align:right;margin-left:auto}
 
+/* Project cards */
+.muted{color:var(--muted)}
+.project{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--river);border-radius:6px;padding:1.1rem 1.25rem;margin:0 0 1rem;max-width:68ch}
+.project-kicker{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:0 0 .35rem!important;font:700 .85rem var(--display);letter-spacing:.05em;text-transform:uppercase;color:var(--river)}
+.project h3{font:700 1.45rem/1.1 var(--display);margin:0 0 .4rem}
+.project-sum{color:var(--muted);margin:0 0 .9rem!important}
+.project-stat{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin-bottom:.4rem}
+.project-stat strong{font:700 2.3rem/1 var(--display);color:var(--ink)}
+.project-also{font-size:.92rem;color:var(--muted);margin:0 0 .9rem!important}
+.project-dl{display:grid;grid-template-columns:9.5rem 1fr;gap:.35rem 1rem;margin:0 0 .9rem;font-size:.95rem}
+.project-dl dt{color:var(--muted)} .project-dl dd{margin:0}
+.project-dl .muted{display:block;font-size:.88rem}
+.project-src{font-size:.85rem;color:var(--muted);margin:0!important}
+@media (max-width:520px){.project-dl{grid-template-columns:1fr}.project-dl dd{margin-bottom:.4rem}}
+
 footer{border-top:1px solid var(--rule);padding:2rem 0 3rem;font-size:.88rem;color:var(--muted)}
 footer p{max-width:80ch;margin:.4rem 0}
 
