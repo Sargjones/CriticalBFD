@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-12",
+  "projects": [
+    {
+      "id": "downtown-revitalization-phase-1",
+      "name": "Downtown Revitalization Project, Phase 1",
+      "owner": "City of Brantford",
+      "status": "Underground work finishing",
+      "area": "Brant Avenue, Colborne Street, Dalhousie Street, Icomm Drive and Hill Street",
+      "summary": "Replacing century-old sanitary, water and storm systems under the downtown core, then rebuilding the roads and sidewalks above them.",
+      "work": [
+        { "stage": "distribution", "label": "Watermain installed", "metres": 550 },
+        { "stage": "wastewater", "label": "Sanitary sewer installed", "metres": 970, "note": "at depths of up to 14 metres" },
+        { "stage": "downstream", "label": "Storm sewer installed", "metres": 320 }
+      ],
+      "as_of": "2026-12-11",
+      "schedule": {
+        "started": "Fall 2025",
+        "planned_finish": "End of August 2026",
+        "planned_source": "https://www.brantford.ca/news/posts/construction-to-begin-on-phase-1-of-downtown-revitalization-project/",
+        "current_finish": "Underground work tentatively December 18, 2026; electrical and hardscaping in early 2027",
+        "current_source": "https://www.brantford.ca/news/posts/downtown-revitalization-project-weekly-update-december-14-to-18-2026/"
+      },
+      "cost": {
+        "value": null,
+        "note": "Funded in part by the Government of Canada and the Government of Ontario."
+      },
+      "source": {
+        "title": "City of Brantford: Downtown Revitalization Project weekly update, December 14 to 18, 2026",
+        "url": "https://www.brantford.ca/news/posts/downtown-revitalization-project-weekly-update-december-14-to-18-2026/"
+      },
+      "more": "https://www.brantford.ca/NewDowntown"
+    }
+  ]
+}
