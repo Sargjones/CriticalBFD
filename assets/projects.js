@@ -29,7 +29,7 @@
             '<dt>Current estimate</dt><dd>' + esc(s.current_finish) + ' <a href="' + esc(s.current_source) + '">(source)</a></dd>' +
             '<dt>Cost</dt><dd>' + (p.cost.value ? esc(p.cost.value) : 'Not published. ') + '<span class="muted">' + esc(p.cost.note) + '</span></dd>' +
           '</dl>' +
-          '<p class="project-src">Figures as of ' + date(p.as_of) + '. Source: <a href="' + esc(p.source.url) + '">' + esc(p.source.title) + '</a>. <a href="' + esc(p.more) + '">Project page</a></p>' +
+          '<p class="project-src">Figures as of ' + date(p.as_of) + '. Source: <a href="' + esc(p.source.url) + '">' + esc(p.source.title) + '</a>. <a href="' + esc(p.more) + '">Project background</a></p>' +
         '</article>';
       });
       if (cards.length) slot.innerHTML = '<h2>Active projects</h2>' + cards.join('');
