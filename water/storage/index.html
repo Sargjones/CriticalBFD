@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reservoirs and towers — CriticalBFD</title>
-<meta name="description" content="Reservoirs and elevated tanks hold treated water so the city has steady pressure, peak supply and water for firefighting.">
+<meta name="description" content="Reservoirs and water towers hold treated water so every part of the city has steady pressure, enough for the busiest hours, and a reserve for fires and emergencies.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,48 +29,219 @@
 <main class="wrap">
   <p class="crumbs"><a href="/water/">The water journey</a> · Stage 3 of 7</p>
   <h1 class="page">Reservoirs and towers</h1>
-  <p class="dek">Reservoirs and elevated tanks hold treated water so the city has steady pressure, peak supply and water for firefighting.</p>
+  <p class="dek">Reservoirs and water towers hold treated water so every part of the city has steady pressure, enough for the busiest hours, and a reserve for fires and emergencies.</p>
 
 <div class="stage">
  <div>
-  <section>
-    <h2>What it is</h2>
-    <p>Treated water doesn't go straight from the plant to taps. It is pumped into reservoirs and elevated tanks spread across the city's pressure districts. Storage keeps pressure steady on high ground, covers the daily peaks when everyone showers or waters lawns, and holds a reserve for fighting fires.</p>
+  <section id="primer">
+    <h2>Water storage 101</h2>
+    <p>A few terms make the rest of this page easier to follow.</p>
+    <dl class="primer">
+      <dt>Pressure district</dt>
+      <dd>An area of the city at similar ground heights, served at the same water pressure. Pressure rises by about 9.8 kilopascals (1.4 psi) for every metre water drops, so one system spanning Brantford's hills and river valley would over-pressurize low areas and starve high ones. Brantford has three districts.</dd>
+      <dt>Hydraulic grade line (HGL)</dt>
+      <dd>The height, above sea level, that water in a district would rise to in an open pipe. Pressure at your tap depends on the gap between the HGL and your ground height. In PD2/3, with an HGL of 281 m, a home at 230 m gets about 51 m of "head", roughly 500 kPa or 73 psi.</dd>
+      <dt>Elevated tank (water tower)</dt>
+      <dd>Storage raised high enough that gravity alone sets the district's pressure. The tower <em>is</em> the HGL. It keeps water flowing at pressure during a power failure, covers the morning and evening peaks so pumps can run steadily, and holds a fire reserve. The City calls these "floating" storage because the water level rises and falls with demand.</dd>
+      <dt>Reservoir</dt>
+      <dd>Storage at or below ground. It can hold far more water for less money, but every litre has to be pumped back out. Brantford calls these "pumped" storage.</dd>
+      <dt>Pumping stations</dt>
+      <dd>Brantford uses four kinds:
+        <ul>
+          <li><strong>Low lift:</strong> lifts raw river water from the Holmedale Canal into the treatment plant.</li>
+          <li><strong>High lift:</strong> pushes treated water out of the plant into the city. Holmedale's high lift pumps feed PD1 directly.</li>
+          <li><strong>Secondary stations at reservoirs:</strong> Tollgate, Wayne Gretzky and Northwest pump stored water up into the higher districts.</li>
+          <li><strong>Booster:</strong> lifts water already in the pipes from a lower district to a higher one. Albion Street is used mainly in emergencies; Colborne Street West and Strawberry Hill are planned.</li>
+        </ul>
+      </dd>
+      <dt>Pressure-reducing valve (PRV)</dt>
+      <dd>The opposite of a booster: lets water flow from a higher district into a lower one without over-pressurizing it. The plan uses PRVs to share the new PD2/3 tower's water with PD1.</dd>
+      <dt>Firm capacity</dt>
+      <dd>What a pumping station can deliver with its largest pump out of service, so the system still works when a pump fails.</dd>
+      <dt>Required storage</dt>
+      <dd>The plan sizes each district's storage for three things added together: a major fire (A), the daily peaks when use outruns pumping (B), and an emergency reserve (C).</dd>
+    </dl>
   </section>
-  <section>
-    <h2>How it's doing</h2>
-    <ul>
-      <li><strong>Shellard Lane elevated tank</strong> is now operating in West Brant. The City built it to add storage and fix low water pressure in high-ground areas.</li>
-      <li><strong>King George Road elevated tank</strong> is the preferred site from the City's environmental assessment for Pressure District 2/3, with room for more storage as the city grows.</li>
-      <li><strong>Wayne Gretzky Pumping Station and Reservoir</strong> upgrades are planned to add operating capacity and support the new elevated tank.</li>
-    </ul>
-    <div class="gap"><strong>Coming next:</strong> a map of every reservoir and tower, with capacity and status, from the Master Servicing Plan's storage tables.</div>
-  </section>
-  <section>
-    <h2>What it costs</h2>
-    <table class="costs">
-      <thead><tr><th scope="col">Cost</th><th scope="col">What's known</th></tr></thead>
+  <section id="districts">
+    <h2>The three districts</h2>
+    <div class="tablewrap wide"><table class="costs">
+      <thead><tr><th scope="col">District</th><th scope="col">Serves</th><th scope="col">HGL</th><th scope="col">Residents, 2021 → 2051</th><th scope="col">Jobs, 2021 → 2051</th></tr></thead>
       <tbody>
-      <tr><td>Build</td><td>Wayne Gretzky Pumping Station and Reservoir upgrades: about $10 million (industry listing estimate; tender and construction tentatively summer 2026). Tower costs to be confirmed from City tenders.</td></tr>
-      <tr><td>Operate and maintain</td><td>Included in the Water Financial Plan (March 2022), not broken out by facility.</td></tr>
-      <tr><td>Staff</td><td>Not published by facility. CriticalBFD will estimate from public budget documents and label it as an estimate, or ask the City.</td></tr>
+        <tr><td><strong>PD1</strong></td><td>Low-lying south Brantford along the Grand River, including downtown, Shellard Lane and Tutela Heights</td><td>271 m</td><td>47,402 → 85,237<br><span class="muted">+80%</span></td><td>9,346 → 25,104<br><span class="muted">+169%</span></td></tr>
+        <tr><td><strong>PD2/3</strong></td><td>Homes and businesses in north Brantford, industrial areas in east Brantford, and a small growth area in the east</td><td>281 m</td><td>47,261 → 95,961<br><span class="muted">+103%</span></td><td>24,487 → 48,259<br><span class="muted">+97%</span></td></tr>
+        <tr><td><strong>PD4</strong></td><td>Mainly industrial areas in northwest Brantford</td><td>304 m</td><td>8,633 → 14,846<br><span class="muted">+72%</span></td><td>3,160 → 23,429<br><span class="muted">+641%</span></td></tr>
       </tbody>
-    </table>
+    </table></div>
+    <p class="swipe">Swipe sideways to see the whole table →</p>
+    <p>Every district grows, but not the same way. PD2/3 roughly doubles its residents. PD4, mostly industrial land in the northwest, gains few residents but goes from about 3,200 jobs to more than 23,000. PD4's fire-fighting storage need also more than triples, from 2.24 to 7.68 ML. Industrial sites generally need far more water to fight a fire than homes do.</p>
+    <div class="gap"><strong>2026 figures aren't available.</strong> The plan publishes district populations for 2021 and 2051 only. The 2026 Census will give a current count, but not by pressure district. CriticalBFD will ask the City whether it tracks one.</div>
+    <p class="maplink"><strong>Map:</strong> the City's map of the three districts and its water facilities is Figure 2 (Section 4.1) of the <a href="https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf">Water Master Plan</a>.</p>
   </section>
-  <section>
+  <section id="now">
+    <h2>What's there now</h2>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">Facility</th><th scope="col">District</th><th scope="col">Type</th><th scope="col" class="num">Holds</th></tr></thead>
+      <tbody>
+        <tr><td>Holmedale reservoir</td><td>PD1</td><td>Reservoir (pumped)</td><td class="num">18.3 ML</td></tr>
+        <tr><td>Shellard Lane elevated tank</td><td>PD1</td><td>Elevated tank (floating)</td><td class="num">6.0 ML</td></tr>
+        <tr><td>Tollgate reservoir</td><td>PD2/3</td><td>Reservoir (pumped)</td><td class="num">11.8 ML</td></tr>
+        <tr><td>Wayne Gretzky reservoir</td><td>PD2/3</td><td>Reservoir (pumped)</td><td class="num">13.6 ML</td></tr>
+        <tr><td>King George elevated tank<br><span class="muted">To be decommissioned (5 to 10 years)</span></td><td>PD2/3</td><td>Elevated tank (floating)</td><td class="num">2.7 ML</td></tr>
+        <tr><td>Northwest reservoir</td><td>PD4</td><td>Reservoir (pumped)</td><td class="num">12.0 ML</td></tr>
+        <tr class="total"><td>Total</td><td></td><td></td><td class="num">64.4 ML</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">Pumping station</th><th scope="col">Type</th><th scope="col">District</th><th scope="col" class="num">Firm capacity</th></tr></thead>
+      <tbody>
+        <tr><td>Holmedale high lift pumps (at the plant)</td><td>High lift</td><td>PD1</td><td class="num">100 ML/d</td></tr>
+        <tr><td>Albion Street booster</td><td>Booster (emergency use)</td><td>PD2/3</td><td class="num">22.9 ML/d</td></tr>
+        <tr><td>Tollgate</td><td>Secondary, at a reservoir</td><td>PD2/3</td><td class="num">70 ML/d <span class="muted">(48 observed)</span></td></tr>
+        <tr><td>Wayne Gretzky</td><td>Secondary, at a reservoir</td><td>PD2/3</td><td class="num">67.7 ML/d</td></tr>
+        <tr><td>Northwest</td><td>Secondary, at a reservoir</td><td>PD4</td><td class="num">36.3 ML/d</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section id="new-tower">
+    <div class="spotlight">
+      <p class="kicker">The new tower</p>
+      <h2>A new water tower for PD2/3, on King George Road</h2>
+      <p>The biggest storage project in the plan is a new elevated tank for PD2/3, phase 1 budgeted at $29.6 million within five years. Its location was set in the City's 2023 environmental assessment: <strong>Site 3, on the east side of King George Road</strong>, chosen over a site on the west side of King George and one on the north side of Powerline Road.</p>
+      <ul class="cols"><li>Ground elevation of 228 to 232 m suits an elevated tank</li><li>Close to existing 400 mm watermains and future watermains north of Powerline Road</li><li>Willing property owner</li><li>Largely avoids homes, no known heritage impacts, cleared for archaeology</li><li>Fastest in-service date and room for future storage</li></ul>
+      <dl class="mini">
+        <dt>Height</dt><dd>About 53 m</dd>
+        <dt>Top water level</dt><dd>283 m above sea level</dd>
+        <dt>Site</dt><dd>About 1.6 ha (4 acres), with room for future storage</dd>
+        <dt>In service</dt><dd>Expected 2026 to 2028</dd>
+      </dl>
+      <p>It will replace the King George tank, which is near the end of its life. What's still unsettled is <em>how big</em> it will be (see the questions below).</p>
+      <p class="muted">Sources: <a href="https://www.brantford.ca/media/bzkiofoc/rpt-2023-02-23-brantford_wst_pd_2_3_mcea_report.pdf">environmental assessment report</a>, <a href="https://www.brantford.ca/media/hmtfgov5/notice-of-completion-pressure-district-23-water-storage-tank-municipal-class-environmental-assessment.pdf">Notice of Completion</a> (with site map), <a href="https://www.brantford.ca/media/usxmln4b/pd-2-3_wst_pic.pdf">public meeting boards</a>.</p>
+    </div>
+    <h3>The tower with no site yet</h3>
+    <p>The plan also budgets $37.1 million for a <strong>PD4 elevated tank</strong> in 10 to 20 years. No site has been published. When the City picks one, these are the things that typically decide it:</p>
+    <ul>
+      <li><strong>Ground elevation.</strong> Higher ground means a shorter, cheaper tower. PD4's tank needs a top water level near its 304 m HGL.</li>
+      <li><strong>Closeness to demand and big watermains.</strong> Less new pipe, and steadier pressure where water is used.</li>
+      <li><strong>Land ownership.</strong> City-owned land or a willing seller is faster and cheaper than expropriation.</li>
+      <li><strong>Neighbours and land use.</strong> Setbacks from homes, sightlines and compatible zoning.</li>
+      <li><strong>Aviation limits.</strong> Brantford Municipal Airport sits just west-southwest of the city, and the County of Brant's zoning includes an airport protection overlay around it. A 50 m tower near the flight paths could need obstruction lighting or a different site.</li>
+      <li><strong>Natural and cultural heritage.</strong> Woodlands, wetlands, archaeology and built heritage.</li>
+      <li><strong>Ground conditions, access and security</strong> for building and maintaining it.</li>
+      <li><strong>Room to grow,</strong> as the King George Road site was chosen to allow.</li>
+    </ul>
+    <p>CriticalBFD will follow the PD4 tower and report when a site study starts.</p>
+  </section>
+  <section id="enough">
+    <h2>Is there enough?</h2>
+    <p>Today all three districts have more storage than they need. By 2051, with the plan's growth forecast and no new storage, all three fall short.</p>
+    <figure class="chartbox">
+<svg class="tchart" viewBox="0 0 640 332" role="img" aria-labelledby="sc-t sc-d">
+<title id="sc-t">Storage available compared with storage needed, by pressure district</title>
+<desc id="sc-d">PD1: 24.3 ML available, 21.73 needed in 2021, 34.01 needed in 2051; PD2/3: 28.1 ML available, 21.58 needed in 2021, 38.72 needed in 2051; PD4: 12.0 ML available, 5.61 needed in 2021, 18.56 needed in 2051</desc>
+<line class="g" x1="70.0" x2="70.0" y1="18" y2="306"/>
+<text class="ax" x="70.0" y="322" text-anchor="middle">0 ML</text>
+<line class="g" x1="181.1" x2="181.1" y1="18" y2="306"/>
+<text class="ax" x="181.1" y="322" text-anchor="middle">10 ML</text>
+<line class="g" x1="292.2" x2="292.2" y1="18" y2="306"/>
+<text class="ax" x="292.2" y="322" text-anchor="middle">20 ML</text>
+<line class="g" x1="403.3" x2="403.3" y1="18" y2="306"/>
+<text class="ax" x="403.3" y="322" text-anchor="middle">30 ML</text>
+<line class="g" x1="514.4" x2="514.4" y1="18" y2="306"/>
+<text class="ax" x="514.4" y="322" text-anchor="middle">40 ML</text>
+<text class="lb" x="60" y="62.0" text-anchor="end">PD1</text>
+<rect class="avail" x="70" y="26" width="270.0" height="18" rx="2"/>
+<text class="ax" x="346.0" y="39">24.3</text>
+<rect class="need21" x="70" y="49" width="241.4" height="18" rx="2"/>
+<text class="ax" x="317.4" y="62">21.7</text>
+<rect class="need51" x="70" y="72" width="377.9" height="18" rx="2"/>
+<text class="ax" x="453.9" y="85">34.0</text>
+<text class="lb short" x="636" y="85" text-anchor="end">-9.7</text>
+<text class="lb" x="60" y="154.0" text-anchor="end">PD2/3</text>
+<rect class="avail" x="70" y="118" width="312.2" height="18" rx="2"/>
+<text class="ax" x="388.2" y="131">28.1</text>
+<rect class="need21" x="70" y="141" width="239.8" height="18" rx="2"/>
+<text class="ax" x="315.8" y="154">21.6</text>
+<rect class="need51" x="70" y="164" width="430.2" height="18" rx="2"/>
+<text class="ax" x="506.2" y="177">38.7</text>
+<text class="lb short" x="636" y="177" text-anchor="end">-13.3</text>
+<text class="lb" x="60" y="246.0" text-anchor="end">PD4</text>
+<rect class="avail" x="70" y="210" width="133.3" height="18" rx="2"/>
+<text class="ax" x="209.3" y="223">12.0</text>
+<rect class="need21" x="70" y="233" width="62.3" height="18" rx="2"/>
+<text class="ax" x="138.3" y="246">5.6</text>
+<rect class="need51" x="70" y="256" width="206.2" height="18" rx="2"/>
+<text class="ax" x="282.2" y="269">18.6</text>
+<text class="lb short" x="636" y="269" text-anchor="end">-6.6</text>
+</svg>
+      <p class="swipe">Swipe sideways to see the whole chart →</p>
+      <figcaption><span class="key avail"></span> Available now &nbsp; <span class="key need21"></span> Needed, 2021 &nbsp; <span class="key need51"></span> Needed, 2051. The number on the right is the 2051 surplus or shortfall, in million litres.</figcaption>
+    </figure>
+    <ul>
+      <li><strong>PD2/3 and PD1</strong> are short 13.3 ML and 9.7 ML. The plan covers both with the new PD2/3 tower, sharing water with PD1 through pressure-reducing valves at Tollgate and Wayne Gretzky. It notes PD1 will need more storage after 2051.</li>
+      <li><strong>PD4</strong> is short 6.6 ML, to be covered by the PD4 tower in 10 to 20 years.</li>
+    </ul>
+    <p class="correction"><strong>Correction, December 18, 2026:</strong> an earlier version of this page said the plan had no storage project for PD1. That was wrong. The plan covers PD1 through the new PD2/3 tower, as described above.</p>
+  </section>
+  <section id="questions">
+    <h2>Questions we're taking to the City</h2>
+    <p>The City's own documents don't always agree. Where they differ, CriticalBFD shows both and asks. These aren't accusations: plans get revised, and older text gets carried forward. But the size and timing of a water tower affect everyone in the district, so the public numbers should match.</p>
+    <article class="q open"><p class="qstatus">Asking the City</p><h3>How big is the new PD2/3 tower?</h3><dl><dt>One document says</dt><dd>Master plan capital table: two phases, 6.0 ML (0 to 5 years) and 11.0 ML (5 to 10 years), 17 ML in total. <span class="muted">(Water Master Plan 2025 Amendment, Table 44; Executive Summary, Table 12)</span></dd><dt>Another says</dt><dd>Master plan executive summary text: one new 11.7 ML tank, sized for both PD2/3 and PD1. <span class="muted">(Executive Summary, Section 5.2.3)</span></dd><dt>And</dt><dd>2023 environmental assessment: an interim tank of about 8 ML, smaller than the 12 ML the earlier master plan suggested. <span class="muted">(PD2/3 Class EA Project File Report, Section 3.1)</span></dd></dl></article>
+    <article class="q open"><p class="qstatus">Asking the City</p><h3>Does the planned storage cover PD1 and PD2/3 together?</h3><dl><dt>One document says</dt><dd>By 2051, PD1 is short 9.71 ML and PD2/3 is short 13.32 ML: 23.0 ML combined. <span class="muted">(Water Master Plan 2025 Amendment, Table 21)</span></dd><dt>Another says</dt><dd>The PD2/3 tower is meant to cover both districts, but the capital table plans 17 ML and the summary text 11.7 ML. <span class="muted">(Table 44; Executive Summary, Section 5.2.3)</span></dd><dt>Our read</dt><dd>CriticalBFD may be missing how the plan counts storage across districts, so we are asking rather than concluding.</dd></dl></article>
+    <article class="q open"><p class="qstatus">Asking the City</p><h3>How big is the PD4 tower?</h3><dl><dt>One document says</dt><dd>Capital table: 9.0 ML. <span class="muted">(Table 44; Executive Summary, Table 12)</span></dd><dt>Another says</dt><dd>Executive summary text: 2.7 ML. <span class="muted">(Executive Summary, Section 5.2.3)</span></dd><dt>Our read</dt><dd>PD4&#x27;s 2051 shortfall is 6.56 ML, so 9.0 ML would cover it and 2.7 ML would not.</dd></dl></article>
+    <article class="q open"><p class="qstatus">Asking the City</p><h3>Can the old King George tank last until it is retired?</h3><dl><dt>One document says</dt><dd>The 2023 assessment says the tank needs substantial investment to operate beyond about 2029. <span class="muted">(PD2/3 Class EA Project File Report, Section 1.1)</span></dd><dt>Another says</dt><dd>The master plan schedules its decommissioning in 5 to 10 years, roughly 2031 to 2036. <span class="muted">(Table 44 (W-D-001))</span></dd></dl></article>
+    <article class="q minor"><p class="qstatus">Minor</p><h3>Shellard Lane tank: built or under construction?</h3><dl><dt>One document says</dt><dd>Capital table: completed in 2021. <span class="muted">(Table 44 (W-ET-003))</span></dd><dt>Another says</dt><dd>Executive summary text: currently under construction. <span class="muted">(Executive Summary, Section 5.2.3)</span></dd><dt>Our read</dt><dd>The tank is open; the summary text looks carried over from the earlier plan.</dd></dl></article>
+    <article class="q explained"><p class="qstatus">Explained, confirming</p><h3>Albion booster station: upgrade, then retire?</h3><dl><dt>One document says</dt><dd>Upgrade budgeted at 0 to 10 years ($5.2 million) and decommissioning at 5 to 10 years ($0.7 million). <span class="muted">(Table 44 (W-P-006, W-D-002))</span></dd><dt>Another says</dt><dd>The plan treats retirement as conditional, to be evaluated further as growth occurs. <span class="muted">(Sections 8.3.1.1 and 8.3.1.2)</span></dd><dt>Our read</dt><dd>Not a contradiction, but worth confirming which happens first.</dd></dl></article>
+    <p>CriticalBFD is sending these questions to the City and will update this page with its answers, including if we've misread something.</p>
+    <h3>Read the documents yourself</h3>
+    <ul class="docs"><li><a href="https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf">Water Master Plan, Master Servicing Plan 2025 Amendment (June 2026)</a>. <span class="muted">Facilities (Tables 13 and 14), district populations (Table 8), storage needs (Tables 20 and 21), capital program (Table 44), district map (Figure 2).</span></li><li><a href="https://www.brantford.ca/media/vxfdlnnw/1_brantford-msp-executive-summary-2025-amendment.pdf">Master Servicing Plan Executive Summary, 2025 Amendment (June 2026)</a>. <span class="muted">Storage summary (Section 5.2.3), capital program (Table 12).</span></li><li><a href="https://www.brantford.ca/media/bzkiofoc/rpt-2023-02-23-brantford_wst_pd_2_3_mcea_report.pdf">PD2/3 Water Storage Tank Class EA, Project File Report (June 2023)</a>. <span class="muted">Site selection, tank size, height, timing.</span></li><li><a href="https://www.brantford.ca/media/hmtfgov5/notice-of-completion-pressure-district-23-water-storage-tank-municipal-class-environmental-assessment.pdf">PD2/3 Water Storage Tank Class EA, Notice of Completion (March 2023)</a>. <span class="muted">Preferred solution and site map.</span></li><li><a href="https://www.brantford.ca/media/usxmln4b/pd-2-3_wst_pic.pdf">PD2/3 Water Storage Tank Class EA, Public Information Centre boards (May 2022)</a>. <span class="muted">The three sites considered.</span></li><li><a href="https://www.brantford.ca/your-government/city-plans-and-projects/environmental-assessment-projects/pressure-district-23-water-storage-tank/">City of Brantford: PD2/3 Water Storage Tank project page</a>. <span class="muted">Study history and documents.</span></li></ul>
+    <p class="muted">How we checked: every figure on this page was read from the documents above and is labelled with its table or section number. CriticalBFD's own calculations, such as totals and percentages, are marked as ours.</p>
+  </section>
+  <section id="costs">
+    <h2>What it costs</h2>
+    <p>Planned storage projects, in 2025 dollars:</p>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">When</th><th scope="col">Project</th><th scope="col" class="num">Cost</th></tr></thead>
+      <tbody>
+        <tr><td>0 to 5 years</td><td>PD2/3 elevated tank, phase 1, 6 ML <span class="muted">(W-ET-001)</span></td><td class="num">$29.6 million</td></tr>
+        <tr><td>5 to 10 years</td><td>PD2/3 elevated tank, phase 2, 11 ML <span class="muted">(W-ET-004)</span></td><td class="num">$27.0 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Decommission King George elevated tank <span class="muted">(W-D-001)</span></td><td class="num">$1.3 million</td></tr>
+        <tr><td>10 to 20 years</td><td>PD4 elevated tank, 9 ML <span class="muted">(W-ET-002)</span></td><td class="num">$37.1 million</td></tr>
+        <tr class="total"><td></td><td>Total, storage</td><td class="num">$95.1 million</td></tr>
+      </tbody>
+    </table></div>
+    <p>Planned pumping projects, in 2025 dollars:</p>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">When</th><th scope="col">Project</th><th scope="col" class="num">Cost</th></tr></thead>
+      <tbody>
+        <tr><td>0 to 5 years</td><td>Holmedale high lift pump upgrades <span class="muted">(W-P-001)</span></td><td class="num">$3.8 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Colborne Street West booster pumping station (11.1 ML/d) <span class="muted">(W-P-004)</span></td><td class="num">$18.2 million</td></tr>
+        <tr><td>0 to 10 years</td><td>Albion booster pumping station upgrades (25.9 ML/d) <span class="muted">(W-P-006)</span></td><td class="num">$5.2 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Wayne Gretzky pump upgrades <span class="muted">(W-P-002)</span></td><td class="num">$9.4 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Tollgate pump upgrades <span class="muted">(W-P-003)</span></td><td class="num">$10.7 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Decommission Albion booster pumping station <span class="muted">(W-D-002)</span></td><td class="num">$0.7 million</td></tr>
+        <tr><td>10 to 20 years</td><td>Strawberry Hill booster pumping station (0.9 ML/d) <span class="muted">(W-P-005)</span></td><td class="num">$13.7 million</td></tr>
+        <tr class="total"><td></td><td>Total, pumping</td><td class="num">$61.6 million</td></tr>
+      </tbody>
+    </table></div>
+    <p>The Shellard Lane tank, the most recent addition, is listed at $10.8 million. Operating and staff costs aren't published by facility; the City's Water Financial Plan (March 2022) covers operations as a whole.</p>
+  </section>
+  <section id="watch">
     <h2>What to watch</h2>
     <ul>
-      <li>Construction progress on the new elevated tank.</li>
-      <li>Tender awards for the Wayne Gretzky Pumping Station and Reservoir upgrades.</li>
+      <li>Tenders and construction for the King George Road tower, and the size the City actually builds.</li>
+      <li>The Wayne Gretzky pumping station upgrade, which an industry listing ties to the new tower.</li>
+      <li>When the old King George tank is retired, and whether the new tower is running first.</li>
+      <li>A site study for the PD4 tower.</li>
+      <li>The City's answers to the questions above.</li>
     </ul>
   </section>
   <section>
     <h2>Sources</h2>
     <ul class="sources">
+      <li><a href="https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf">City of Brantford: Water Master Plan, Master Servicing Plan 2025 Amendment (June 2026)</a></li>
+      <li><a href="https://www.brantford.ca/media/vxfdlnnw/1_brantford-msp-executive-summary-2025-amendment.pdf">City of Brantford: Master Servicing Plan executive summary, 2025 Amendment (June 2026)</a></li>
       <li><a href="https://brantford.ca/en/city-marks-official-opening-of-new-elevated-water-storage-tank.aspx">City of Brantford: City marks official opening of new elevated water storage tank</a></li>
       <li><a href="https://www.brantford.ca/your-government/city-plans-and-projects/environmental-assessment-projects/pressure-district-23-water-storage-tank/">City of Brantford: Pressure District 2/3 water storage tank environmental assessment</a></li>
-      <li><a href="https://projects.constructconnect.com/details/7117722-rfp-engineering-wayne-gretzky-pumping-station-and-reservoir-upgrades%26find_loc=-N3S-5B6">ConstructConnect: Wayne Gretzky Pumping Station and Reservoir upgrades (project listing)</a></li>
-      <li><a href="https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf">City of Brantford: Water Master Plan, Master Servicing Plan 2025 Amendment (June 2026)</a></li>
       <li><a href="https://www.brantford.ca/en/living-here/resources/Documents/Water-Quality-Reports/Water-Financial-Plan-2022.pdf">City of Brantford: Water Financial Plan (Hemson, March 2022)</a></li>
       <li><a href="https://brantford.bidsandtenders.ca">City of Brantford: Bids and tenders</a></li>
     </ul>
@@ -80,9 +251,13 @@
   <aside class="facts">
     <h2>At a glance</h2>
     <dl>
-      <dt>Newest tank</dt><dd>Shellard Lane, 346 Shellard Lane</dd>
-      <dt>Planned</dt><dd>King George Road elevated tank</dd>
-      <dt>Upgrade</dt><dd>Wayne Gretzky Pumping Station and Reservoir</dd>
+      <dt>Storage today</dt><dd>64.4 ML in 6 facilities</dd>
+      <dt>Pressure districts</dt><dd>3</dd>
+      <dt>Short by 2051</dt><dd>All three districts</dd>
+      <dt>New tower</dt><dd>East side of King George Road</dd>
+      <dt>Open questions</dt><dd>4, asking the City</dd>
+      <dt>Planned storage</dt><dd>$95.1 million (2025$)</dd>
+      <dt>Planned pumping</dt><dd>$61.6 million (2025$)</dd>
     </dl>
   </aside>
 </div>
