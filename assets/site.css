@@ -140,8 +140,8 @@ footer p{max-width:80ch;margin:.4rem 0}
 .tchart .need21{fill:var(--rule)}
 .tchart .need51{fill:var(--amber)}
 .tchart .short{fill:var(--flood)}
-.key{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;vertical-align:-1px;margin-right:.2rem}
-.key.avail{background:var(--river)} .key.need21{background:var(--rule)} .key.need51{background:var(--amber)}
+.swatch{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;vertical-align:-1px;margin-right:.2rem}
+.swatch.avail{background:var(--river)} .swatch.need21{background:var(--rule)} .swatch.need51{background:var(--amber)}
 .costs tr.sub td{font-size:.85rem;color:var(--muted);padding-top:0;border-top:0}
 @media (max-width:600px){.costs td:first-child{white-space:normal}.costs{font-size:.9rem}}
 
