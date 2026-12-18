@@ -141,10 +141,11 @@
   "watermains": [
     {
       "id": "W-M-001",
-      "name": "King George Road watermain",
+      "name": "King George Road watermain upsizing (existing 400 mm main replaced with 750 mm)",
       "diameter_mm": 750,
       "cost": 25564000,
-      "timing": "0 to 5 years"
+      "timing": "0 to 5 years",
+      "note": "Upsizes the existing King George Road watermain from 400 mm to 750 mm, from Tollgate pumping station to the proposed east-west collector road in the north expansion lands or the new PD2/3 tower (Water Master Plan 2025 Amendment, Section 9.2.2)."
     },
     {
       "id": "W-M-002",
