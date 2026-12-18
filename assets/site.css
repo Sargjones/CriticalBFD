@@ -109,6 +109,28 @@ footer p{max-width:80ch;margin:.4rem 0}
 @media (max-width:760px){
   .journey{grid-template-columns:1fr;gap:1.75rem}
   .journey li:not(:last-child)::after{display:block;content:"↓";right:auto;left:1.2rem;top:auto;bottom:-1.55rem}
-  .stage{grid-template-columns:1fr;gap:1.5rem}
+  .stage{grid-template-columns:minmax(0,1fr);gap:1.5rem}
   aside.facts{position:static;order:-1}
 }
+
+/* Stage 2 capacity chart */
+.chartbox{margin:1.25rem 0 1.25rem;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1rem 1rem .75rem;max-width:68ch}
+.chartbox{overflow-x:auto}
+.tchart{width:100%;min-width:540px;height:auto;display:block}
+.tchart text{font-family:var(--body);fill:var(--ink)}
+.tchart .ax{font-size:12px;fill:var(--muted)}
+.tchart .lb{font-size:13px;font-weight:600}
+.tchart .g{stroke:var(--rule)}
+.tchart .mk{stroke:var(--muted);stroke-dasharray:2 4}
+.tchart .cap{stroke:var(--flood);stroke-width:2.5}
+.tchart .capl{fill:var(--flood)}
+.tchart .trg{stroke:var(--amber);stroke-dasharray:6 4;stroke-width:1.5}
+.tchart .trgl{fill:var(--amber);font-weight:500}
+.tchart .est{stroke:var(--river);stroke-width:2.5;stroke-dasharray:7 5}
+.tchart .dot{fill:var(--river)} .tchart .dot.open{fill:var(--panel);stroke:var(--river);stroke-width:2.5}
+.chartbox figcaption{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.costs .num{text-align:right;white-space:nowrap}
+.costs tr.total td{font-weight:700;border-top:2px solid var(--ink)}
+
+.swipe{display:none;font-size:.82rem;color:var(--muted);margin:.4rem 0 0}
+@media (max-width:600px){.swipe{display:block}}
