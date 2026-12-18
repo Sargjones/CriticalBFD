@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Watermains and pumping — CriticalBFD</title>
-<meta name="description" content="Underground watermains and pumping stations carry treated water from storage to every street, home and business.">
+<meta name="description" content="Underground watermains, valves, hydrants and pumping stations carry treated water from storage to every street, home and business.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,6 +18,7 @@
     <nav aria-label="Main">
       <ul>
         <li><a href="/water/" aria-current="page">Water</a></li>
+        <li><a href="/water/questions/">Questions</a></li>
         <li><a href="/#monitors">Monitors</a></li>
         <li><a href="/#brief">Weekly brief</a></li>
         <li><a href="https://criticalto.ca">CriticalTO</a></li>
@@ -29,55 +30,197 @@
 <main class="wrap">
   <p class="crumbs"><a href="/water/">The water journey</a> · Stage 4 of 7</p>
   <h1 class="page">Watermains and pumping</h1>
-  <p class="dek">Underground watermains and pumping stations carry treated water from storage to every street, home and business.</p>
+  <p class="dek">Underground watermains, valves, hydrants and pumping stations carry treated water from storage to every street, home and business.</p>
 
 <div class="stage">
  <div>
-  <section>
+  <section id="what">
     <h2>What it is</h2>
-    <p>The distribution system is the network of watermains, valves, hydrants and pumping stations under the city's streets. It is the largest and least visible part of the water system, and most of its cost is in replacing pipes as they age.</p>
+    <p>The distribution system is everything between the treatment plant and your property line: the pipes under the streets, the valves that isolate sections for repairs, the hydrants, and the pumping stations that move water up into the higher parts of the city. It's the largest and least visible part of the water system.</p>
+    <div class="statgrid">
+      <div><strong>515.2 km</strong><span>of watermain</span></div>
+      <div><strong>3,015</strong><span>fire hydrants</span></div>
+      <div><strong>9,163</strong><span>valves</span></div>
+      <div><strong>44,942</strong><span>service connections</span></div>
+    </div>
+    <p>The City values the network at $506.9 million to replace. The average pipe is 38 years old, a little over half of its expected 72-year life, and the City rates the network's overall condition as good.</p>
   </section>
-  <section>
-    <h2>How it's doing</h2>
-    <ul>
-      <li>In Tutela Heights, the City took over the water system from the County and is installing 1,210 metres of 300 mm watermain to improve service.</li>
-    </ul>
-    <div class="gap"><strong>Coming next:</strong> kilometres of watermain, pipe age, main breaks, and a live list of water and sewer tenders from the City's bids and tenders site.</div>
+  <section id="primer">
+    <h2>How water moves: a primer</h2>
+    <p>The <a href="/water/storage/#primer">storage page</a> explains pressure districts and water towers. These are the parts that move water between them.</p>
+    <dl class="primer">
+      <dt>Trunk and distribution watermains</dt>
+      <dd>Trunk mains are the large pipes, usually 400 mm across or bigger, that carry water across the city. Distribution mains are the smaller pipes, often 150 to 300 mm, that run down each street and connect to homes and hydrants.</dd>
+      <dt>Water pressure</dt>
+      <dd>Brantford designs its system to keep pressure between 40 and 100 psi in normal use, and above 20 psi everywhere while firefighters draw from a hydrant.</dd>
+      <dt>Fire flow</dt>
+      <dd>How much water a hydrant can deliver to fight a fire. The City's target depends on what's being protected, from 50 litres per second on a dead-end residential street to 250 L/s in industrial areas. Old, narrow or corroded pipes are the usual reason an area falls short.</dd>
+      <dt>Pumping stations</dt>
+      <dd>Brantford uses four kinds:
+        <ul>
+          <li><strong>Low lift:</strong> lifts raw river water from the Holmedale Canal into the treatment plant.</li>
+          <li><strong>High lift:</strong> pushes treated water out of the plant into the city. Holmedale's high lift pumps feed PD1 directly.</li>
+          <li><strong>Secondary stations at reservoirs:</strong> Tollgate, Wayne Gretzky and Northwest pump stored water up into the higher districts.</li>
+          <li><strong>Booster:</strong> lifts water already in the pipes from a lower district to a higher one. Albion Street is used mainly in emergencies; Colborne Street West and Strawberry Hill are planned to fix low pressure.</li>
+        </ul>
+      </dd>
+      <dt>Pressure-reducing valve (PRV)</dt>
+      <dd>The opposite of a booster: lets water flow from a higher district into a lower one without over-pressurizing it.</dd>
+      <dt>Firm capacity</dt>
+      <dd>What a pumping station can deliver with its largest pump out of service, so the system still works when a pump fails.</dd>
+      <dt>Service connection and curb stop</dt>
+      <dd>The small pipe from the watermain to a building, and the shut-off valve near the property line. In most Ontario cities, the municipality owns the pipe up to the curb stop and the property owner owns the rest.</dd>
+    </dl>
   </section>
-  <section>
-    <h2>What it costs</h2>
-    <table class="costs">
-      <thead><tr><th scope="col">Cost</th><th scope="col">What's known</th></tr></thead>
+  <section id="pumps">
+    <h2>Pumping stations</h2>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">Station</th><th scope="col">Type</th><th scope="col">District</th><th scope="col" class="num">Firm capacity</th></tr></thead>
       <tbody>
-      <tr><td>Build and replace</td><td>To be extracted from the Master Servicing Plan capital program and City tenders.</td></tr>
-      <tr><td>Operate and maintain</td><td>Included in the Water Financial Plan (March 2022).</td></tr>
-      <tr><td>Staff</td><td>Not published by facility. CriticalBFD will estimate from public budget documents and label it as an estimate, or ask the City.</td></tr>
+        <tr><td>Holmedale high lift pumps (at the plant)</td><td>High lift</td><td>PD1</td><td class="num">100 ML/d</td></tr>
+        <tr><td>Albion Street booster</td><td>Booster (emergency use)</td><td>PD2/3</td><td class="num">22.9 ML/d</td></tr>
+        <tr><td>Tollgate</td><td>Secondary, at a reservoir</td><td>PD2/3</td><td class="num">70 ML/d <span class="muted">(48 observed)</span></td></tr>
+        <tr><td>Wayne Gretzky</td><td>Secondary, at a reservoir</td><td>PD2/3</td><td class="num">67.7 ML/d</td></tr>
+        <tr><td>Northwest</td><td>Secondary, at a reservoir</td><td>PD4</td><td class="num">36.3 ML/d</td></tr>
       </tbody>
-    </table>
+    </table></div>
+    <p class="muted">Source: Water Master Plan 2025 Amendment, Table 13 (firm capacity: with the largest pump out of service).</p>
   </section>
-  <section>
+  <section id="performance">
+    <h2>How it's doing</h2>
+    <div class="statgrid">
+      <div><strong>86.9%</strong><span>of properties have full fire flow (target 94.3% by 2034)</span></div>
+      <div><strong>19</strong><span>watermain breaks that interrupted service in 2024</span></div>
+      <div><strong>2,182</strong><span>private lead service pipes still in use</span></div>
+      <div><strong>3</strong><span>boil water advisories in three years</span></div>
+    </div>
+    <ul>
+      <li><strong>Fire flow.</strong> About 13.1% of properties don't yet get the fire flow the City's standard calls for. The gaps are mostly downtown, along intensification corridors and pressure district boundaries, and on older or smaller pipes, including old cast iron.</li>
+      <li><strong>Low pressure</strong> is a known problem near Colborne Street West and Strawberry Hill. New booster stations are planned for both.</li>
+      <li><strong>Breaks.</strong> Most of 2024's 19 breaks were fixed within a day. In 2025, breaks added up to 742 "connection-days" without water (one home out for one day counts as one), below the City's target level of 1,000 a year.</li>
+      <li><strong>Leakage.</strong> The City's leakage index is 1.4, with a target of 0.8 by 2028. Lower means less treated water lost through leaks.</li>
+      <li><strong>Lead.</strong> 2,182 privately owned service pipes are still lead. The City aims to bring that to 1,282 by 2034.</li>
+      <li><strong>Boil water advisories.</strong> There were 3 in the last three years. The most recent, in August 2023, was caused by contamination during construction.</li>
+    </ul>
+  </section>
+  <section class="projects" data-projects="distribution" aria-live="polite">
+    <h2>Active projects</h2>
+    <p class="muted">Loading project data…</p>
+  </section>
+  <section id="planned">
+    <h2>What's planned</h2>
+    <p>The master plan lists 35 watermain projects totalling $179.9 million (CriticalBFD's sum), in 2025 dollars. Judging by their names, most serve growth: the north expansion lands along King George, Oak Park and Powerline roads, the east expansion lands, and Tutela Heights. A smaller group fixes the existing city.</p>
+    <ul>
+      <li><strong>Biggest single project:</strong> a 750 mm King George Road watermain, $25.6 million within five years, to supply the north.</li>
+      <li><strong>Fire flow upgrades:</strong> $14.5 million within five years to replace undersized pipes where hydrants fall short.</li>
+      <li><strong>Downtown trunk watermain:</strong> $2.6 million in five to ten years, alongside the downtown reconstruction.</li>
+    </ul>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">When</th><th scope="col" class="num">Watermain spending</th></tr></thead>
+      <tbody>
+        <tr><td>0 to 5 years</td><td class="num">$102.0 million</td></tr>
+        <tr><td>0 to 10 years</td><td class="num">$1.3 million</td></tr>
+        <tr><td>5 to 10 years</td><td class="num">$50.5 million</td></tr>
+        <tr><td>10 to 20 years</td><td class="num">$26.1 million</td></tr>
+        <tr class="total"><td>Total</td><td class="num">$179.9 million</td></tr>
+      </tbody>
+    </table></div>
+    <details class="full">
+      <summary>See all 35 watermain projects</summary>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">When</th><th scope="col">Project</th><th scope="col">Size</th><th scope="col" class="num">Cost</th></tr></thead>
+      <tbody>
+        <tr><td>0 to 5 years</td><td>King George Road watermain <span class="muted">(W-M-001)</span></td><td>750 mm</td><td class="num">$25.6 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Oak Park Road trunk watermain <span class="muted">(W-M-002)</span></td><td>600 mm</td><td class="num">$20.0 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Fire flow watermain upgrades <span class="muted">(W-M-030)</span></td><td>300 mm</td><td class="num">$14.5 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Powerline Road trunk watermain <span class="muted">(W-M-003)</span></td><td>600 mm</td><td class="num">$11.3 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Shellard Lane watermain upgrade <span class="muted">(W-M-031)</span></td><td>600 mm</td><td class="num">$8.7 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Mount Pleasant Road upgrades <span class="muted">(W-M-022)</span></td><td>300 mm</td><td class="num">$5.1 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Lynden Road distribution main extension <span class="muted">(W-M-019)</span></td><td>300 mm</td><td class="num">$4.4 million</td></tr>
+        <tr><td>0 to 5 years</td><td>East-West Collector Road local <span class="muted">(W-M-017)</span></td><td>300 mm</td><td class="num">$2.5 million</td></tr>
+        <tr><td>0 to 5 years</td><td>East Expansion Lands residential loop <span class="muted">(W-M-020)</span></td><td>300 mm</td><td class="num">$2.3 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Powerline Road local <span class="muted">(W-M-016)</span></td><td>300 mm</td><td class="num">$2.1 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Park Road North trunk <span class="muted">(W-M-015)</span></td><td>600 mm</td><td class="num">$1.7 million</td></tr>
+        <tr><td>0 to 5 years</td><td>East-West Collector Road trunk <span class="muted">(W-M-013)</span></td><td>400 mm</td><td class="num">$1.6 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Conklin Road upgrades <span class="muted">(W-M-023)</span></td><td>300 mm</td><td class="num">$1.3 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Brantwood Park Road trunk <span class="muted">(W-M-014)</span></td><td>400 mm</td><td class="num">$1.0 million</td></tr>
+        <tr><td>0 to 10 years</td><td>Albion Street trunk <span class="muted">(W-M-034)</span></td><td>400 mm</td><td class="num">$1.0 million</td></tr>
+        <tr><td>0 to 10 years</td><td>McMurray Street trunk <span class="muted">(W-M-035)</span></td><td>300 mm</td><td class="num">$0.2 million</td></tr>
+        <tr><td>0 to 10 years</td><td>Albion Street distribution <span class="muted">(W-M-033)</span></td><td>150 mm</td><td class="num">$0.0 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Paris Road trunk watermain <span class="muted">(W-M-006)</span></td><td>600 mm</td><td class="num">$15.8 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Upsize Fairview Drive/Lynden Road trunk <span class="muted">(W-M-027)</span></td><td>600 mm</td><td class="num">$10.9 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Upsize Lynden Road trunk <span class="muted">(W-M-032)</span></td><td>600 mm</td><td class="num">$7.7 million</td></tr>
+        <tr><td>5 to 10 years</td><td>East Expansion Lands employment loop <span class="muted">(W-M-021)</span></td><td>300 mm</td><td class="num">$3.7 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Downtown trunk watermain <span class="muted">(W-M-028)</span></td><td>400 mm</td><td class="num">$2.6 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Tutela Heights Road upgrades <span class="muted">(W-M-024)</span></td><td>300 mm</td><td class="num">$2.5 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Powerline Road distribution <span class="muted">(W-M-008)</span></td><td>300 mm</td><td class="num">$2.2 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Powerline Road distribution <span class="muted">(W-M-007)</span></td><td>300 mm</td><td class="num">$2.0 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Garden Avenue watermain upgrade <span class="muted">(W-M-029)</span></td><td>300 mm</td><td class="num">$1.7 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Lynden Road trunk upgrades <span class="muted">(W-M-018)</span></td><td>300 mm</td><td class="num">$1.3 million</td></tr>
+        <tr><td>10 to 20 years</td><td>PD2/3 East-West Collector trunk <span class="muted">(W-M-011)</span></td><td>600 mm</td><td class="num">$5.0 million</td></tr>
+        <tr><td>10 to 20 years</td><td>PD4 East-West Collector trunk <span class="muted">(W-M-009)</span></td><td>400 mm</td><td class="num">$4.9 million</td></tr>
+        <tr><td>10 to 20 years</td><td>PD2/3 East-West Collector trunk <span class="muted">(W-M-012)</span></td><td>600 mm</td><td class="num">$4.7 million</td></tr>
+        <tr><td>10 to 20 years</td><td>PD2/3 East-West Collector trunk <span class="muted">(W-M-010)</span></td><td>400 mm</td><td class="num">$4.0 million</td></tr>
+        <tr><td>10 to 20 years</td><td>Tutela Heights Collector Road distribution <span class="muted">(W-M-025)</span></td><td>300 mm</td><td class="num">$3.4 million</td></tr>
+        <tr><td>10 to 20 years</td><td>Davern Road distribution <span class="muted">(W-M-026)</span></td><td>300 mm</td><td class="num">$1.7 million</td></tr>
+        <tr><td>10 to 20 years</td><td>North-South Collector Road trunk <span class="muted">(W-M-004)</span></td><td>600 mm</td><td class="num">$1.6 million</td></tr>
+        <tr><td>10 to 20 years</td><td>North-South Collector Road local <span class="muted">(W-M-005)</span></td><td>300 mm</td><td class="num">$0.8 million</td></tr>
+        <tr class="total"><td></td><td>Total</td><td></td><td class="num">$179.9 million</td></tr>
+      </tbody>
+    </table></div>
+    </details>
+    <p>Planned pumping projects, in 2025 dollars:</p>
+    <div class="tablewrap"><table class="costs">
+      <thead><tr><th scope="col">When</th><th scope="col">Project</th><th scope="col" class="num">Cost</th></tr></thead>
+      <tbody>
+        <tr><td>0 to 5 years</td><td>Holmedale high lift pump upgrades <span class="muted">(W-P-001)</span></td><td class="num">$3.8 million</td></tr>
+        <tr><td>0 to 5 years</td><td>Colborne Street West booster pumping station (11.1 ML/d) <span class="muted">(W-P-004)</span></td><td class="num">$18.2 million</td></tr>
+        <tr><td>0 to 10 years</td><td>Albion booster pumping station upgrades (25.9 ML/d) <span class="muted">(W-P-006)</span></td><td class="num">$5.2 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Wayne Gretzky pump upgrades <span class="muted">(W-P-002)</span></td><td class="num">$9.4 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Tollgate pump upgrades <span class="muted">(W-P-003)</span></td><td class="num">$10.7 million</td></tr>
+        <tr><td>5 to 10 years</td><td>Decommission Albion booster pumping station <span class="muted">(W-D-002)</span></td><td class="num">$0.7 million</td></tr>
+        <tr><td>10 to 20 years</td><td>Strawberry Hill booster pumping station (0.9 ML/d) <span class="muted">(W-P-005)</span></td><td class="num">$13.7 million</td></tr>
+        <tr class="total"><td></td><td>Total, pumping</td><td class="num">$61.6 million</td></tr>
+      </tbody>
+    </table></div>
+    <p>Day-to-day costs for operating the network aren't published separately. The City's Water Financial Plan (March 2022) covers operations as a whole.</p>
+  </section>
+  <section id="questions">
+    <h2>Questions for the City</h2>
+    <p>Some of what residents most want to know about their own street isn't published. CriticalBFD is asking for it, and will update this page with the City's answers.</p>
+    <article class="q open" id="q-fire-flow"><p class="qstatus">Open question <span class="pill build">Not yet sent</span></p><h3>Where are the 13% of properties without full fire flow?</h3><dl><dt>What&#x27;s published</dt><dd>86.9% of properties have the fire flow they need today; the target is 94.3% by 2034. <span class="muted">(Asset Management Plan 2025, Table 7)</span></dd><dt>What&#x27;s missing</dt><dd>The master plan describes the gaps only in general terms: downtown, intensification corridors, district boundaries and older cast iron mains. Its map (Figure 7) isn&#x27;t searchable. <span class="muted">(Water Master Plan 2025 Amendment, Sections 5.1 and 5.3.2)</span></dd><dt>Our read</dt><dd>Residents and businesses can&#x27;t tell whether their street is one of them. A list or map by street would help.</dd></dl></article>
+    <article class="q open" id="q-breaks"><p class="qstatus">Open question <span class="pill build">Not yet sent</span></p><h3>How many watermains break each year?</h3><dl><dt>What&#x27;s published</dt><dd>19 breaks caused service interruptions in 2024. <span class="muted">(Asset Management Plan 2025, page 47)</span></dd><dt>What&#x27;s missing</dt><dd>No multi-year break count or break rate per 100 km is published, and neither the asset plan nor the 2025 annual report gives a 2025 count. <span class="muted">(Asset Management Plan 2025; Water System 2025 Annual Summary Report)</span></dd><dt>Our read</dt><dd>Break rates are the standard way to track ageing pipe. We&#x27;re asking for the last ten years.</dd></dl></article>
+    <article class="q open" id="q-lead"><p class="qstatus">Open question <span class="pill build">Not yet sent</span></p><h3>Which streets still have lead service pipes?</h3><dl><dt>What&#x27;s published</dt><dd>2,182 privately owned lead service lines remain; the target is 1,282 by 2034. <span class="muted">(Asset Management Plan 2025, Table 9)</span></dd><dt>Our read</dt><dd>That target would still leave about 1,300 lead lines in place. We&#x27;re asking where they are and how owners are told.</dd></dl></article>
+    <article class="q minor" id="q-pump-count"><p class="qstatus">Minor <span class="pill build">Not yet sent</span></p><h3>How many pumping stations does Brantford have?</h3><dl><dt>One document says</dt><dd>Master plan: four stand-alone stations plus the high lift station at the plant (five). <span class="muted">(Water Master Plan 2025 Amendment, Sections 4.1 and 4.3)</span></dd><dt>Another says</dt><dd>Asset management plan: four pump stations. The 2025 annual report lists one booster station. <span class="muted">(Asset Management Plan 2025, Table 5; Water System 2025 Annual Summary Report, Table 10)</span></dd><dt>Our read</dt><dd>Probably a difference in what each document counts, not a real conflict.</dd></dl></article>
+    <article class="q open" id="q-downtown-cost"><p class="qstatus">Open question <span class="pill build">Not yet sent</span></p><h3>What does Downtown Revitalization Phase 1 cost?</h3><dl><dt>What&#x27;s published</dt><dd>Progress figures (550 m watermain, 970 m sanitary, 320 m storm) and funding partners, but no dollar figures. <span class="muted">(City of Brantford weekly update, December 14 to 18, 2026)</span></dd><dt>What&#x27;s missing</dt><dd>The contract value and the amount spent so far.</dd></dl></article>
+    <p class="allq"><a href="/water/questions/">See all 18 questions for the City, across every stage →</a></p>
+  </section>
+  <section id="documents">
+    <h2>Read the documents yourself</h2>
+    <ul class="docs"><li><a href="https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf">Water Master Plan, Master Servicing Plan 2025 Amendment (June 2026)</a>. <span class="muted">Design standards (Tables 1 and 4), problem areas (Section 5), pumping stations (Table 13), capital program (Table 44).</span></li><li><a href="https://www.brantford.ca/media/11mjuktj/environmental_services_2025_amp.pdf">Environmental Services Asset Management Plan (June 2025)</a>. <span class="muted">Network size, age and condition (Table 5), levels of service (Tables 7 and 9), breaks and boil water advisories (page 47).</span></li><li><a href="https://www.brantford.ca/media/aikmezmk/2025-watersystem-annualsummaryreport.pdf">Water System 2025 Annual Summary Report</a>. <span class="muted">2025 flows, sampling results, inspection score.</span></li></ul>
+    <p class="muted">How we checked: every figure on this page was read from the documents above and is labelled with its table or section number. Totals and percentages marked as ours are CriticalBFD's own calculations.</p>
+  </section>
+  <section id="watch">
     <h2>What to watch</h2>
     <ul>
-      <li>Watermain replacement tenders and awards.</li>
+      <li>The fire flow upgrade program: which streets come first.</li>
+      <li>The King George Road and Oak Park Road trunk mains, which open up the north for development.</li>
+      <li>Booster stations for Colborne Street West and Strawberry Hill.</li>
+      <li>Progress on replacing lead service pipes.</li>
       <li>Watermain work bundled into road projects, such as downtown reconstruction.</li>
     </ul>
-  </section>
-  <section>
-    <h2>Sources</h2>
-    <ul class="sources">
-      <li><a href="https://brantford.ca/en/your-government/tutela-heights-water-system-assumption.aspx">City of Brantford: Tutela Heights water system assumption</a></li>
-      <li><a href="https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf">City of Brantford: Water Master Plan, Master Servicing Plan 2025 Amendment (June 2026)</a></li>
-      <li><a href="https://www.brantford.ca/en/living-here/resources/Documents/Water-Quality-Reports/Water-Financial-Plan-2022.pdf">City of Brantford: Water Financial Plan (Hemson, March 2022)</a></li>
-      <li><a href="https://brantford.bidsandtenders.ca">City of Brantford: Bids and tenders</a></li>
-    </ul>
-    <p class="updated">Page last updated <time datetime="2026-12-11">December 11, 2026</time>.</p>
   </section>
  </div>
   <aside class="facts">
     <h2>At a glance</h2>
     <dl>
-      <dt>Status</dt><dd>Page in development</dd>
-      <dt>Live data planned</dt><dd>Water and sewer tenders</dd>
+      <dt>Watermain</dt><dd>515.2 km</dd>
+      <dt>Hydrants</dt><dd>3,015</dd>
+      <dt>Average pipe age</dt><dd>38 years</dd>
+      <dt>Replacement value</dt><dd>$506.9 million</dd>
+      <dt>Full fire flow</dt><dd>86.9% of properties</dd>
+      <dt>Planned watermains</dt><dd>$179.9 million (2025$)</dd>
+      <dt>Planned pumping</dt><dd>$61.6 million (2025$)</dd>
     </dl>
   </aside>
 </div>
@@ -94,6 +237,6 @@
     <p>Figures are drawn from public documents and may lag the City's own records. River data is provisional. Do not use this site for decisions about personal or public safety. In an emergency, call 911.</p>
   </div>
 </footer>
-
+<script src="/assets/projects.js"></script>
 </body>
 </html>
