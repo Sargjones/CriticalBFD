@@ -15,7 +15,6 @@
     {v:555,  t:"Fourth Line floods (Six Nations)"},
     {v:600,  t:"Gilkison St. closed", hot:true},
     {v:1800, t:"1974 flood"},
-    {v:3000, t:"Feb 2018 peak"},
     {v:3400, t:"Dike capacity", hot:true}
   ];
   function stateFor(q){
