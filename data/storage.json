@@ -1,0 +1,396 @@
+{
+  "updated": "2026-12-18",
+  "units": "ML (million litres) for storage; ML/d for pumping",
+  "districts": [
+    {
+      "id": "PD1",
+      "name": "Pressure District 1",
+      "serves": "Low-lying south Brantford along the Grand River, including downtown, Shellard Lane and Tutela Heights",
+      "fed_by": "Directly from the Holmedale treatment plant's high lift pumps",
+      "hgl_m": 271,
+      "population": {
+        "2021": 47402,
+        "2051": 85237
+      },
+      "employment": {
+        "2021": 9346,
+        "2051": 25104
+      }
+    },
+    {
+      "id": "PD2/3",
+      "name": "Pressure District 2/3",
+      "serves": "Homes and businesses in north Brantford, industrial areas in east Brantford, and a small growth area in the east",
+      "fed_by": "Water pumped up from the treatment plant through several pumping stations",
+      "hgl_m": 281,
+      "population": {
+        "2021": 47261,
+        "2051": 95961
+      },
+      "employment": {
+        "2021": 24487,
+        "2051": 48259
+      }
+    },
+    {
+      "id": "PD4",
+      "name": "Pressure District 4",
+      "serves": "Mainly industrial areas in northwest Brantford",
+      "fed_by": "A 900 mm watermain from the treatment plant, then the Northwest pumping station and reservoir",
+      "hgl_m": 304,
+      "population": {
+        "2021": 8633,
+        "2051": 14846
+      },
+      "employment": {
+        "2021": 3160,
+        "2051": 23429
+      }
+    }
+  ],
+  "districts_source": "Water Master Plan 2025 Amendment, Section 4.1",
+  "facilities": [
+    {
+      "name": "Holmedale reservoir",
+      "district": "PD1",
+      "type": "Reservoir (pumped)",
+      "capacity": 18.3
+    },
+    {
+      "name": "Shellard Lane elevated tank",
+      "district": "PD1",
+      "type": "Elevated tank (floating)",
+      "capacity": 6.0
+    },
+    {
+      "name": "Tollgate reservoir",
+      "district": "PD2/3",
+      "type": "Reservoir (pumped)",
+      "capacity": 11.8
+    },
+    {
+      "name": "Wayne Gretzky reservoir",
+      "district": "PD2/3",
+      "type": "Reservoir (pumped)",
+      "capacity": 13.6
+    },
+    {
+      "name": "King George elevated tank",
+      "district": "PD2/3",
+      "type": "Elevated tank (floating)",
+      "capacity": 2.7,
+      "note": "To be decommissioned (5 to 10 years)"
+    },
+    {
+      "name": "Northwest reservoir",
+      "district": "PD4",
+      "type": "Reservoir (pumped)",
+      "capacity": 12.0
+    }
+  ],
+  "facilities_source": "Water Master Plan 2025 Amendment, Table 14",
+  "pumping": [
+    {
+      "name": "Holmedale high lift pumps (at the plant)",
+      "district": "PD1",
+      "firm": 100
+    },
+    {
+      "name": "Albion Street booster",
+      "district": "PD2/3",
+      "firm": 22.9
+    },
+    {
+      "name": "Tollgate",
+      "district": "PD2/3",
+      "firm": 70.0,
+      "observed_firm": 48.0
+    },
+    {
+      "name": "Wayne Gretzky",
+      "district": "PD2/3",
+      "firm": 67.7
+    },
+    {
+      "name": "Northwest",
+      "district": "PD4",
+      "firm": 36.3
+    }
+  ],
+  "pumping_source": "Water Master Plan 2025 Amendment, Table 13 (firm capacity: with the largest pump out of service)",
+  "requirement": {
+    "explainer": "Required storage = fire flow (A) + equalization for daily peaks (B) + emergency reserve (C).",
+    "y2021": {
+      "PD1": {
+        "fire": 8.16,
+        "equalization": 6.33,
+        "emergency": 7.24,
+        "required": 21.73,
+        "available": 24.3,
+        "balance": 2.57
+      },
+      "PD2/3": {
+        "fire": 8.16,
+        "equalization": 6.23,
+        "emergency": 7.19,
+        "required": 21.58,
+        "available": 28.1,
+        "balance": 6.52
+      },
+      "PD4": {
+        "fire": 2.24,
+        "equalization": 1.5,
+        "emergency": 1.87,
+        "required": 5.61,
+        "available": 12.0,
+        "balance": 6.39
+      }
+    },
+    "y2051": {
+      "PD1": {
+        "fire": 8.16,
+        "equalization": 14.51,
+        "emergency": 11.34,
+        "required": 34.01,
+        "available": 24.3,
+        "balance": -9.71
+      },
+      "PD2/3": {
+        "fire": 8.16,
+        "equalization": 17.65,
+        "emergency": 12.91,
+        "required": 38.72,
+        "available": 25.4,
+        "balance": -13.32
+      },
+      "PD4": {
+        "fire": 7.68,
+        "equalization": 4.7,
+        "emergency": 6.19,
+        "required": 18.56,
+        "available": 12.0,
+        "balance": -6.56
+      }
+    },
+    "note_2051": "2051 available storage assumes no new facilities. PD2/3 drops from 28.1 to 25.4 ML because the King George elevated tank is decommissioned.",
+    "source": "Water Master Plan 2025 Amendment, Section 5.2.3, Tables 20 and 21"
+  },
+  "projects_storage": [
+    {
+      "id": "W-ET-001",
+      "name": "PD2/3 elevated tank, phase 1",
+      "district": "PD2/3",
+      "size": 6.0,
+      "timing": "0 to 5 years",
+      "cost": 29627000
+    },
+    {
+      "id": "W-ET-004",
+      "name": "PD2/3 elevated tank, phase 2",
+      "district": "PD2/3",
+      "size": 11.0,
+      "timing": "5 to 10 years",
+      "cost": 27025000
+    },
+    {
+      "id": "W-D-001",
+      "name": "Decommission King George elevated tank",
+      "district": "PD2/3",
+      "size": null,
+      "timing": "5 to 10 years",
+      "cost": 1337000
+    },
+    {
+      "id": "W-ET-002",
+      "name": "PD4 elevated tank",
+      "district": "PD4",
+      "size": 9.0,
+      "timing": "10 to 20 years",
+      "cost": 37098000,
+      "note": "The executive summary text gives 2.7 ML for this tank; the capital table gives 9.0 ML."
+    }
+  ],
+  "completed": {
+    "id": "W-ET-003",
+    "name": "PD1 elevated tank (Shellard Lane)",
+    "size": 6.0,
+    "cost": 10828000,
+    "status": "Listed as completed in 2021"
+  },
+  "projects_pumping": [
+    {
+      "id": "W-P-001",
+      "name": "Holmedale high lift pump upgrades",
+      "timing": "0 to 5 years",
+      "cost": 3779000
+    },
+    {
+      "id": "W-P-004",
+      "name": "Colborne Street West booster pumping station (11.1 ML/d)",
+      "timing": "0 to 5 years",
+      "cost": 18181000
+    },
+    {
+      "id": "W-P-006",
+      "name": "Albion booster pumping station upgrades (25.9 ML/d)",
+      "timing": "0 to 10 years",
+      "cost": 5213000
+    },
+    {
+      "id": "W-P-002",
+      "name": "Wayne Gretzky pump upgrades",
+      "timing": "5 to 10 years",
+      "cost": 9355000
+    },
+    {
+      "id": "W-P-003",
+      "name": "Tollgate pump upgrades",
+      "timing": "5 to 10 years",
+      "cost": 10691000
+    },
+    {
+      "id": "W-D-002",
+      "name": "Decommission Albion booster pumping station",
+      "timing": "5 to 10 years",
+      "cost": 668000
+    },
+    {
+      "id": "W-P-005",
+      "name": "Strawberry Hill booster pumping station (0.9 ML/d)",
+      "timing": "10 to 20 years",
+      "cost": 13744000
+    }
+  ],
+  "projects_source": "Water Master Plan 2025 Amendment, Table 44; Executive Summary, Table 12 (2025 dollars)",
+  "gap_pd1": null,
+  "population_source": "Water Master Plan 2025 Amendment, Table 8 (high growth scenario). No 2026 figures by district are published.",
+  "hgl_source": "Water Master Plan 2025 Amendment, Table 14",
+  "pd1_strategy": {
+    "text": "PD1's 2051 shortfall is to be covered by an oversized new PD2/3 elevated tank, with pressure-reducing valves at Tollgate and Wayne Gretzky stations passing stored water down into PD1. The plan also notes more PD1 storage will be needed after 2051.",
+    "source": "Water Master Plan 2025 Amendment, Sections 8.3.2 and 9.1.3, Table 35; Executive Summary, Section 5.2.3"
+  },
+  "new_tower": {
+    "name": "New Pressure District 2/3 elevated tank",
+    "site": "Site 3, east side of King George Road (preferred site from the City's environmental assessment)",
+    "sites_considered": [
+      "Site 1: north side of Powerline Road",
+      "Site 2: west side of King George Road",
+      "Site 3: east side of King George Road"
+    ],
+    "why_site_3": [
+      "Ground elevation of 228 to 232 m suits an elevated tank",
+      "Close to existing 400 mm watermains and future watermains north of Powerline Road",
+      "Willing property owner",
+      "Largely avoids homes, no known heritage impacts, cleared for archaeology",
+      "Fastest in-service date and room for future storage"
+    ],
+    "height_m": 53,
+    "top_water_level_m": 283,
+    "site_ha": 1.6,
+    "ea_interim_size_ml": 8,
+    "ea_master_plan_size_ml": 12,
+    "in_service": "Expected between 2026 and 2028 (environmental assessment)",
+    "notice_of_completion": "2023-03-02",
+    "old_tank": "King George elevated tank is near the end of its life and would need substantial investment to run beyond about 2029; it is to be retired once the new tank works.",
+    "source": "PD2/3 Water Storage Tank Class EA Project File Report (AECOM, June 2023), Executive Summary, Sections 1.1, 3.1, 6.4 and Conclusions; Notice of Completion (March 2, 2023)"
+  },
+  "unsited_tower": {
+    "id": "W-ET-002",
+    "name": "PD4 elevated tank",
+    "note": "No site published. 10 to 20 years, $37.1 million (2025$)."
+  },
+  "discrepancies": [
+    {
+      "id": "pd23-size",
+      "title": "How big is the new PD2/3 tower?",
+      "status": "open",
+      "a": "Master plan capital table: two phases, 6.0 ML (0 to 5 years) and 11.0 ML (5 to 10 years), 17 ML in total.",
+      "a_src": "Water Master Plan 2025 Amendment, Table 44; Executive Summary, Table 12",
+      "b": "Master plan executive summary text: one new 11.7 ML tank, sized for both PD2/3 and PD1.",
+      "b_src": "Executive Summary, Section 5.2.3",
+      "c": "2023 environmental assessment: an interim tank of about 8 ML, smaller than the 12 ML the earlier master plan suggested.",
+      "c_src": "PD2/3 Class EA Project File Report, Section 3.1"
+    },
+    {
+      "id": "pd1-pd23-total",
+      "title": "Does the planned storage cover PD1 and PD2/3 together?",
+      "status": "open",
+      "a": "By 2051, PD1 is short 9.71 ML and PD2/3 is short 13.32 ML: 23.0 ML combined.",
+      "a_src": "Water Master Plan 2025 Amendment, Table 21",
+      "b": "The PD2/3 tower is meant to cover both districts, but the capital table plans 17 ML and the summary text 11.7 ML.",
+      "b_src": "Table 44; Executive Summary, Section 5.2.3",
+      "c": "CriticalBFD may be missing how the plan counts storage across districts, so we are asking rather than concluding."
+    },
+    {
+      "id": "pd4-size",
+      "title": "How big is the PD4 tower?",
+      "status": "open",
+      "a": "Capital table: 9.0 ML.",
+      "a_src": "Table 44; Executive Summary, Table 12",
+      "b": "Executive summary text: 2.7 ML.",
+      "b_src": "Executive Summary, Section 5.2.3",
+      "c": "PD4's 2051 shortfall is 6.56 ML, so 9.0 ML would cover it and 2.7 ML would not."
+    },
+    {
+      "id": "king-george-timing",
+      "title": "Can the old King George tank last until it is retired?",
+      "status": "open",
+      "a": "The 2023 assessment says the tank needs substantial investment to operate beyond about 2029.",
+      "a_src": "PD2/3 Class EA Project File Report, Section 1.1",
+      "b": "The master plan schedules its decommissioning in 5 to 10 years, roughly 2031 to 2036.",
+      "b_src": "Table 44 (W-D-001)"
+    },
+    {
+      "id": "shellard-status",
+      "title": "Shellard Lane tank: built or under construction?",
+      "status": "minor",
+      "a": "Capital table: completed in 2021.",
+      "a_src": "Table 44 (W-ET-003)",
+      "b": "Executive summary text: currently under construction.",
+      "b_src": "Executive Summary, Section 5.2.3",
+      "c": "The tank is open; the summary text looks carried over from the earlier plan."
+    },
+    {
+      "id": "albion",
+      "title": "Albion booster station: upgrade, then retire?",
+      "status": "explained",
+      "a": "Upgrade budgeted at 0 to 10 years ($5.2 million) and decommissioning at 5 to 10 years ($0.7 million).",
+      "a_src": "Table 44 (W-P-006, W-D-002)",
+      "b": "The plan treats retirement as conditional, to be evaluated further as growth occurs.",
+      "b_src": "Sections 8.3.1.1 and 8.3.1.2",
+      "c": "Not a contradiction, but worth confirming which happens first."
+    }
+  ],
+  "documents": [
+    {
+      "title": "Water Master Plan, Master Servicing Plan 2025 Amendment (June 2026)",
+      "url": "https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf",
+      "use": "Facilities (Tables 13 and 14), district populations (Table 8), storage needs (Tables 20 and 21), capital program (Table 44), district map (Figure 2)"
+    },
+    {
+      "title": "Master Servicing Plan Executive Summary, 2025 Amendment (June 2026)",
+      "url": "https://www.brantford.ca/media/vxfdlnnw/1_brantford-msp-executive-summary-2025-amendment.pdf",
+      "use": "Storage summary (Section 5.2.3), capital program (Table 12)"
+    },
+    {
+      "title": "PD2/3 Water Storage Tank Class EA, Project File Report (June 2023)",
+      "url": "https://www.brantford.ca/media/bzkiofoc/rpt-2023-02-23-brantford_wst_pd_2_3_mcea_report.pdf",
+      "use": "Site selection, tank size, height, timing"
+    },
+    {
+      "title": "PD2/3 Water Storage Tank Class EA, Notice of Completion (March 2023)",
+      "url": "https://www.brantford.ca/media/hmtfgov5/notice-of-completion-pressure-district-23-water-storage-tank-municipal-class-environmental-assessment.pdf",
+      "use": "Preferred solution and site map"
+    },
+    {
+      "title": "PD2/3 Water Storage Tank Class EA, Public Information Centre boards (May 2022)",
+      "url": "https://www.brantford.ca/media/usxmln4b/pd-2-3_wst_pic.pdf",
+      "use": "The three sites considered"
+    },
+    {
+      "title": "City of Brantford: PD2/3 Water Storage Tank project page",
+      "url": "https://www.brantford.ca/your-government/city-plans-and-projects/environmental-assessment-projects/pressure-district-23-water-storage-tank/",
+      "use": "Study history and documents"
+    }
+  ]
+}
