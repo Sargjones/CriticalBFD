@@ -1,0 +1,55 @@
+{
+  "updated": "2026-12-18",
+  "units": "ML/d (million litres per day)",
+  "plant": {
+    "name": "Holmedale Water Treatment Plant",
+    "rated_capacity": 100,
+    "rated_capacity_source": "Water Master Plan 2025 Amendment, Section 4.2 and Table 45 (Drinking Water Works Permit 063-101)",
+    "permit_to_take_water": 260,
+    "permit_to_take_water_source": "Water Master Plan 2025 Amendment, Table 12",
+    "average_production": 35,
+    "average_production_source": "City of Brantford, water quality FAQ",
+    "city_statement": "enough capacity to serve Brantford until 2031",
+    "city_statement_source": "City of Brantford, water quality FAQ"
+  },
+  "demand": {
+    "note": "Maximum day demand (MDD) is the busiest day of the year. It is what the plant must be sized for.",
+    "existing_mdd": { "year": 2023, "value": 50.9, "source": "Water Master Plan 2025 Amendment, Table 3 and Table 45" },
+    "existing_add": { "year": 2023, "value": 33.0, "source": "Water Master Plan 2025 Amendment, Table 2 (Table 3 gives 33.5)" },
+    "mdd_2008_2023_average": { "value": 48.9, "source": "Water Master Plan 2025 Amendment, Table 3" },
+    "projected_mdd": { "year": 2051, "value": 130.1, "source": "Water Master Plan 2025 Amendment, Table 15; Executive Summary, Table 5" },
+    "projected_add": { "year": 2051, "value": 74.1, "source": "Water Master Plan 2025 Amendment, Table 15" },
+    "interim_years": null,
+    "interim_years_note": "The plan gives no projections for 2031, 2036, 2041 or 2046."
+  },
+  "triggers": [
+    { "value": 80, "label": "Start planning and design", "short": "start design", "people_and_jobs_to_reach": 60000 },
+    { "value": 90, "label": "Start construction", "short": "start building", "people_and_jobs_to_reach": 80000 }
+  ],
+  "triggers_source": "Water Master Plan 2025 Amendment, Section 10.1 and Table 45",
+  "headroom": { "value": 49.1, "people_and_jobs": 95000, "source": "Water Master Plan 2025 Amendment, Table 45" },
+  "growth": {
+    "basis": "High growth scenario, the plan's preferred planning basis",
+    "y2021": { "population": 103596, "employment": 36993 },
+    "y2051": { "population": 196044, "employment": 96792 },
+    "source": "Master Servicing Plan 2025 Amendment, Executive Summary, Table 3"
+  },
+  "per_capita": {
+    "design_rate": 270,
+    "actual_2019_2023": 213,
+    "actual_2008_2023": 227,
+    "unit": "litres per person or job per day",
+    "note": "One combined rate for residents and jobs. The plan does not split residential from industrial, commercial and institutional use.",
+    "source": "Water Master Plan 2025 Amendment, Tables 1 and 2"
+  },
+  "capital": [
+    { "id": "W-TP-001", "name": "Water treatment plant upgrades", "timing": "0 to 5 years", "cost": 126507000 },
+    { "id": "W-TP-002", "name": "Water treatment plant upgrades", "timing": "5 to 10 years", "cost": 7540000 },
+    { "id": "W-TP-003", "name": "Water treatment plant upgrades", "timing": "10 to 20 years", "cost": 152140000 },
+    { "id": "W-TP-004", "name": "New intake canal to Holmedale WTP", "timing": "10 to 20 years", "cost": 80250000 }
+  ],
+  "capital_dollars": "2025 dollars",
+  "capital_source": "Water Master Plan 2025 Amendment, Table 44; Executive Summary, Table 12",
+  "water_program_total": 734287000,
+  "past_upgrade": { "cost": 55000000, "source": "City of Brantford, water quality FAQ" }
+}
