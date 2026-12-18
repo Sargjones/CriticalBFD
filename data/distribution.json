@@ -1,0 +1,453 @@
+{
+  "updated": "2026-12-18",
+  "network": {
+    "watermain_km": 515.2,
+    "valves": 9163,
+    "valve_chambers": 257,
+    "hydrants": 3015,
+    "services": 44942,
+    "meters": 38173,
+    "replacement_cost": 506900000,
+    "average_age_years": 38,
+    "service_life_years": 72,
+    "condition_score": 1.2,
+    "condition_label": "Good",
+    "source": "Environmental Services Asset Management Plan (June 2025), Section 1.3.3 and Table 5"
+  },
+  "standards": {
+    "pressure_psi": [
+      40,
+      100
+    ],
+    "fire_min_psi": 20,
+    "fire_flow_lps": {
+      "Dead-end residential": 50,
+      "Single and semi-detached": 75,
+      "Townhouse and row": 125,
+      "Multi-family": 150,
+      "Commercial": 175,
+      "Institutional": 175,
+      "City centre": 225,
+      "Industrial": 250
+    },
+    "source": "Water Master Plan 2025 Amendment, Table 1 and Table 4"
+  },
+  "performance": {
+    "fire_flow_available_pct": {
+      "now": 86.9,
+      "target_2034": 94.3
+    },
+    "connected_pct": {
+      "now": 97.6,
+      "target_2034": 98.0
+    },
+    "breaks_2024": 19,
+    "break_connection_days_2025": 742,
+    "break_connection_days_target": 1000,
+    "boil_water_advisories_3yr": 3,
+    "last_bwa": "August 2023, caused by contamination during construction",
+    "pressure_complaints": {
+      "now": 78,
+      "target_2034": 87
+    },
+    "leakage_index": {
+      "now": 1.4,
+      "target_2028": 0.8
+    },
+    "lead_services_private": {
+      "now": 2182,
+      "target_2034": 1282
+    },
+    "source": "Environmental Services Asset Management Plan (June 2025), Tables 7 and 9, page 47"
+  },
+  "problem_areas": {
+    "fire_flow": "Mostly downtown, along intensification corridors and pressure district boundaries, and on older or smaller watermains, including areas of older cast iron pipe.",
+    "low_pressure": "Near Colborne Street West and Strawberry Hill. New booster stations are planned for both.",
+    "source": "Water Master Plan 2025 Amendment, Sections 5.1, 5.3.2 and 5.3.3"
+  },
+  "pumping": [
+    {
+      "name": "Holmedale high lift pumps (at the plant)",
+      "district": "PD1",
+      "firm": 100
+    },
+    {
+      "name": "Albion Street booster",
+      "district": "PD2/3",
+      "firm": 22.9
+    },
+    {
+      "name": "Tollgate",
+      "district": "PD2/3",
+      "firm": 70.0,
+      "observed_firm": 48.0
+    },
+    {
+      "name": "Wayne Gretzky",
+      "district": "PD2/3",
+      "firm": 67.7
+    },
+    {
+      "name": "Northwest",
+      "district": "PD4",
+      "firm": 36.3
+    }
+  ],
+  "pumping_source": "Water Master Plan 2025 Amendment, Table 13 (firm capacity: with the largest pump out of service)",
+  "projects_pumping": [
+    {
+      "id": "W-P-001",
+      "name": "Holmedale high lift pump upgrades",
+      "timing": "0 to 5 years",
+      "cost": 3779000
+    },
+    {
+      "id": "W-P-004",
+      "name": "Colborne Street West booster pumping station (11.1 ML/d)",
+      "timing": "0 to 5 years",
+      "cost": 18181000
+    },
+    {
+      "id": "W-P-006",
+      "name": "Albion booster pumping station upgrades (25.9 ML/d)",
+      "timing": "0 to 10 years",
+      "cost": 5213000
+    },
+    {
+      "id": "W-P-002",
+      "name": "Wayne Gretzky pump upgrades",
+      "timing": "5 to 10 years",
+      "cost": 9355000
+    },
+    {
+      "id": "W-P-003",
+      "name": "Tollgate pump upgrades",
+      "timing": "5 to 10 years",
+      "cost": 10691000
+    },
+    {
+      "id": "W-D-002",
+      "name": "Decommission Albion booster pumping station",
+      "timing": "5 to 10 years",
+      "cost": 668000
+    },
+    {
+      "id": "W-P-005",
+      "name": "Strawberry Hill booster pumping station (0.9 ML/d)",
+      "timing": "10 to 20 years",
+      "cost": 13744000
+    }
+  ],
+  "watermains": [
+    {
+      "id": "W-M-001",
+      "name": "King George Road watermain",
+      "diameter_mm": 750,
+      "cost": 25564000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-002",
+      "name": "Oak Park Road trunk watermain",
+      "diameter_mm": 600,
+      "cost": 20006000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-003",
+      "name": "Powerline Road trunk watermain",
+      "diameter_mm": 600,
+      "cost": 11257000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-004",
+      "name": "North-South Collector Road trunk",
+      "diameter_mm": 600,
+      "cost": 1602000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-005",
+      "name": "North-South Collector Road local",
+      "diameter_mm": 300,
+      "cost": 779000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-006",
+      "name": "Paris Road trunk watermain",
+      "diameter_mm": 600,
+      "cost": 15834000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-007",
+      "name": "Powerline Road distribution",
+      "diameter_mm": 300,
+      "cost": 2020000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-008",
+      "name": "Powerline Road distribution",
+      "diameter_mm": 300,
+      "cost": 2152000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-009",
+      "name": "PD4 East-West Collector trunk",
+      "diameter_mm": 400,
+      "cost": 4892000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-010",
+      "name": "PD2/3 East-West Collector trunk",
+      "diameter_mm": 400,
+      "cost": 3994000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-011",
+      "name": "PD2/3 East-West Collector trunk",
+      "diameter_mm": 600,
+      "cost": 4988000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-012",
+      "name": "PD2/3 East-West Collector trunk",
+      "diameter_mm": 600,
+      "cost": 4720000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-013",
+      "name": "East-West Collector Road trunk",
+      "diameter_mm": 400,
+      "cost": 1576000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-014",
+      "name": "Brantwood Park Road trunk",
+      "diameter_mm": 400,
+      "cost": 959000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-015",
+      "name": "Park Road North trunk",
+      "diameter_mm": 600,
+      "cost": 1657000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-016",
+      "name": "Powerline Road local",
+      "diameter_mm": 300,
+      "cost": 2127000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-017",
+      "name": "East-West Collector Road local",
+      "diameter_mm": 300,
+      "cost": 2499000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-018",
+      "name": "Lynden Road trunk upgrades",
+      "diameter_mm": 300,
+      "cost": 1306000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-019",
+      "name": "Lynden Road distribution main extension",
+      "diameter_mm": 300,
+      "cost": 4388000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-020",
+      "name": "East Expansion Lands residential loop",
+      "diameter_mm": 300,
+      "cost": 2286000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-021",
+      "name": "East Expansion Lands employment loop",
+      "diameter_mm": 300,
+      "cost": 3698000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-022",
+      "name": "Mount Pleasant Road upgrades",
+      "diameter_mm": 300,
+      "cost": 5089000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-023",
+      "name": "Conklin Road upgrades",
+      "diameter_mm": 300,
+      "cost": 1295000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-024",
+      "name": "Tutela Heights Road upgrades",
+      "diameter_mm": 300,
+      "cost": 2544000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-025",
+      "name": "Tutela Heights Collector Road distribution",
+      "diameter_mm": 300,
+      "cost": 3447000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-026",
+      "name": "Davern Road distribution",
+      "diameter_mm": 300,
+      "cost": 1650000,
+      "timing": "10 to 20 years"
+    },
+    {
+      "id": "W-M-027",
+      "name": "Upsize Fairview Drive/Lynden Road trunk",
+      "diameter_mm": 600,
+      "cost": 10931000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-028",
+      "name": "Downtown trunk watermain",
+      "diameter_mm": 400,
+      "cost": 2628000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-029",
+      "name": "Garden Avenue watermain upgrade",
+      "diameter_mm": 300,
+      "cost": 1700000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-030",
+      "name": "Fire flow watermain upgrades",
+      "diameter_mm": 300,
+      "cost": 14545000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-031",
+      "name": "Shellard Lane watermain upgrade",
+      "diameter_mm": 600,
+      "cost": 8733000,
+      "timing": "0 to 5 years"
+    },
+    {
+      "id": "W-M-032",
+      "name": "Upsize Lynden Road trunk",
+      "diameter_mm": 600,
+      "cost": 7731000,
+      "timing": "5 to 10 years"
+    },
+    {
+      "id": "W-M-033",
+      "name": "Albion Street distribution",
+      "diameter_mm": 150,
+      "cost": 30000,
+      "timing": "0 to 10 years"
+    },
+    {
+      "id": "W-M-034",
+      "name": "Albion Street trunk",
+      "diameter_mm": 400,
+      "cost": 1020000,
+      "timing": "0 to 10 years"
+    },
+    {
+      "id": "W-M-035",
+      "name": "McMurray Street trunk",
+      "diameter_mm": 300,
+      "cost": 204000,
+      "timing": "0 to 10 years"
+    }
+  ],
+  "watermains_source": "Water Master Plan 2025 Amendment, Table 44 (2025 dollars)",
+  "annual_report_2025": {
+    "max_day": 47.32,
+    "max_day_month": "August",
+    "avg_day": 34.15,
+    "mecp_score": 100,
+    "source": "City of Brantford Water System 2025 Annual Summary Report, Section G"
+  },
+  "discrepancies": [
+    {
+      "id": "fire-flow",
+      "title": "Where are the 13% of properties without full fire flow?",
+      "status": "open",
+      "a": "86.9% of properties have the fire flow they need today; the target is 94.3% by 2034.",
+      "a_src": "Asset Management Plan 2025, Table 7",
+      "b": "The master plan describes the gaps only in general terms: downtown, intensification corridors, district boundaries and older cast iron mains. Its map (Figure 7) isn't searchable.",
+      "b_src": "Water Master Plan 2025 Amendment, Sections 5.1 and 5.3.2",
+      "c": "Residents and businesses can't tell whether their street is one of them. A list or map by street would help."
+    },
+    {
+      "id": "breaks",
+      "title": "How many watermains break each year?",
+      "status": "open",
+      "a": "19 breaks caused service interruptions in 2024.",
+      "a_src": "Asset Management Plan 2025, page 47",
+      "b": "No multi-year break count or break rate per 100 km is published, and neither the asset plan nor the 2025 annual report gives a 2025 count.",
+      "b_src": "Asset Management Plan 2025; Water System 2025 Annual Summary Report",
+      "c": "Break rates are the standard way to track ageing pipe. We're asking for the last ten years."
+    },
+    {
+      "id": "lead",
+      "title": "Which streets still have lead service pipes?",
+      "status": "open",
+      "a": "2,182 privately owned lead service lines remain; the target is 1,282 by 2034.",
+      "a_src": "Asset Management Plan 2025, Table 9",
+      "c": "That target would still leave about 1,300 lead lines in place. We're asking where they are and how owners are told."
+    },
+    {
+      "id": "pump-count",
+      "title": "How many pumping stations does Brantford have?",
+      "status": "minor",
+      "a": "Master plan: four stand-alone stations plus the high lift station at the plant (five).",
+      "a_src": "Water Master Plan 2025 Amendment, Sections 4.1 and 4.3",
+      "b": "Asset management plan: four pump stations. The 2025 annual report lists one booster station.",
+      "b_src": "Asset Management Plan 2025, Table 5; Water System 2025 Annual Summary Report, Table 10",
+      "c": "Probably a difference in what each document counts, not a real conflict."
+    }
+  ],
+  "documents": [
+    {
+      "title": "Water Master Plan, Master Servicing Plan 2025 Amendment (June 2026)",
+      "url": "https://www.brantford.ca/media/3hfn51ox/3_brantford-msp-water-2025-amendment.pdf",
+      "use": "Design standards (Tables 1 and 4), problem areas (Section 5), pumping stations (Table 13), capital program (Table 44)"
+    },
+    {
+      "title": "Environmental Services Asset Management Plan (June 2025)",
+      "url": "https://www.brantford.ca/media/11mjuktj/environmental_services_2025_amp.pdf",
+      "use": "Network size, age and condition (Table 5), levels of service (Tables 7 and 9), breaks and boil water advisories (page 47)"
+    },
+    {
+      "title": "Water System 2025 Annual Summary Report",
+      "url": "https://www.brantford.ca/media/aikmezmk/2025-watersystem-annualsummaryreport.pdf",
+      "use": "2025 flows, sampling results, inspection score"
+    }
+  ]
+}

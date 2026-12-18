@@ -1,0 +1,430 @@
+{
+  "updated": "2026-12-18",
+  "note": "Set 'sent' to the date a question goes to the City (YYYY-MM-DD), and fill 'answer' when the City replies.",
+  "stages": {
+    "river": "The Grand River",
+    "treatment": "Holmedale treatment plant",
+    "storage": "Reservoirs and towers",
+    "distribution": "Watermains and pumping",
+    "use": "Homes and businesses",
+    "wastewater": "Wastewater treatment",
+    "downstream": "Back to the Grand",
+    "general": "Across the whole system"
+  },
+  "questions": [
+    {
+      "id": "spill-precautions",
+      "stage": "river",
+      "title": "What did Brantford do when the Cambridge spill was reported?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "The GRCA and Brantford were told contaminants might travel downstream and took precautionary measures.",
+          "source": "Waterloo Region Record, November 10, 2026, as reported in CriticalBFD's post"
+        },
+        {
+          "label": "What's missing",
+          "text": "What those precautions were, what the City measured at the intake, and the results. We haven't found a public statement from the City.",
+          "source": null
+        },
+        {
+          "label": "More",
+          "text": "Our full post on the spill:",
+          "source": null,
+          "link": {
+            "href": "/posts/cambridge-data-centre-spill.html",
+            "text": "Upstream spill, downstream questions"
+          }
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "until-2031",
+      "stage": "treatment",
+      "title": "Is the plant good \"until 2031\", or longer?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "The plant \"has enough capacity to serve Brantford until 2031.\"",
+          "source": "City of Brantford, water quality FAQ"
+        },
+        {
+          "label": "Another says",
+          "text": "Peak-day demand was 50.9 ML/d in 2023 against a 100 ML/d rating, with expansion design to start at 80 ML/d.",
+          "source": "Water Master Plan 2025 Amendment, Tables 3 and 45"
+        },
+        {
+          "label": "Our read",
+          "text": "The FAQ may predate the 2026 plan. We're asking which is current.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "interim-demand",
+      "stage": "treatment",
+      "title": "What is demand expected to be before 2051?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "Peak-day demand of 50.9 ML/d in 2023 and 130.1 ML/d in 2051.",
+          "source": "Water Master Plan 2025 Amendment, Tables 3 and 15"
+        },
+        {
+          "label": "What's missing",
+          "text": "Projections for 2031, 2036, 2041 or 2046, which would show when the 80 and 90 ML/d triggers are likely to arrive.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "intake-canal",
+      "stage": "treatment",
+      "title": "Why does the plant need a new intake canal?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "A new intake canal to the Holmedale plant, $80.25 million, in 10 to 20 years.",
+          "source": "Water Master Plan 2025 Amendment, Table 44 (W-TP-004)"
+        },
+        {
+          "label": "What's missing",
+          "text": "The reason for it, and what happens to the existing Holmedale Canal.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "pd23-size",
+      "stage": "storage",
+      "title": "How big is the new PD2/3 tower?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "Master plan capital table: two phases, 6.0 ML (0 to 5 years) and 11.0 ML (5 to 10 years), 17 ML in total.",
+          "source": "Water Master Plan 2025 Amendment, Table 44; Executive Summary, Table 12"
+        },
+        {
+          "label": "Another says",
+          "text": "Master plan executive summary text: one new 11.7 ML tank, sized for both PD2/3 and PD1.",
+          "source": "Executive Summary, Section 5.2.3"
+        },
+        {
+          "label": "And",
+          "text": "2023 environmental assessment: an interim tank of about 8 ML, smaller than the 12 ML the earlier master plan suggested.",
+          "source": "PD2/3 Class EA Project File Report, Section 3.1"
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "pd1-pd23-total",
+      "stage": "storage",
+      "title": "Does the planned storage cover PD1 and PD2/3 together?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "By 2051, PD1 is short 9.71 ML and PD2/3 is short 13.32 ML: 23.0 ML combined.",
+          "source": "Water Master Plan 2025 Amendment, Table 21"
+        },
+        {
+          "label": "Another says",
+          "text": "The PD2/3 tower is meant to cover both districts, but the capital table plans 17 ML and the summary text 11.7 ML.",
+          "source": "Table 44; Executive Summary, Section 5.2.3"
+        },
+        {
+          "label": "Our read",
+          "text": "CriticalBFD may be missing how the plan counts storage across districts, so we are asking rather than concluding.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "pd4-size",
+      "stage": "storage",
+      "title": "How big is the PD4 tower?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "Capital table: 9.0 ML.",
+          "source": "Table 44; Executive Summary, Table 12"
+        },
+        {
+          "label": "Another says",
+          "text": "Executive summary text: 2.7 ML.",
+          "source": "Executive Summary, Section 5.2.3"
+        },
+        {
+          "label": "Our read",
+          "text": "PD4's 2051 shortfall is 6.56 ML, so 9.0 ML would cover it and 2.7 ML would not.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "king-george-timing",
+      "stage": "storage",
+      "title": "Can the old King George tank last until it is retired?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "The 2023 assessment says the tank needs substantial investment to operate beyond about 2029.",
+          "source": "PD2/3 Class EA Project File Report, Section 1.1"
+        },
+        {
+          "label": "Another says",
+          "text": "The master plan schedules its decommissioning in 5 to 10 years, roughly 2031 to 2036.",
+          "source": "Table 44 (W-D-001)"
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "shellard-status",
+      "stage": "storage",
+      "title": "Shellard Lane tank: built or under construction?",
+      "status": "minor",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "Capital table: completed in 2021.",
+          "source": "Table 44 (W-ET-003)"
+        },
+        {
+          "label": "Another says",
+          "text": "Executive summary text: currently under construction.",
+          "source": "Executive Summary, Section 5.2.3"
+        },
+        {
+          "label": "Our read",
+          "text": "The tank is open; the summary text looks carried over from the earlier plan.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "albion",
+      "stage": "storage",
+      "title": "Albion booster station: upgrade, then retire?",
+      "status": "explained",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "Upgrade budgeted at 0 to 10 years ($5.2 million) and decommissioning at 5 to 10 years ($0.7 million).",
+          "source": "Table 44 (W-P-006, W-D-002)"
+        },
+        {
+          "label": "Another says",
+          "text": "The plan treats retirement as conditional, to be evaluated further as growth occurs.",
+          "source": "Sections 8.3.1.1 and 8.3.1.2"
+        },
+        {
+          "label": "Our read",
+          "text": "Not a contradiction, but worth confirming which happens first.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "district-population",
+      "stage": "storage",
+      "title": "How many people live in each pressure district today?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "District populations for 2021 and 2051 only.",
+          "source": "Water Master Plan 2025 Amendment, Table 8"
+        },
+        {
+          "label": "What's missing",
+          "text": "A current (2026) count by district, which would show how fast each district is moving toward its storage shortfall.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "fire-flow",
+      "stage": "distribution",
+      "title": "Where are the 13% of properties without full fire flow?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "86.9% of properties have the fire flow they need today; the target is 94.3% by 2034.",
+          "source": "Asset Management Plan 2025, Table 7"
+        },
+        {
+          "label": "What's missing",
+          "text": "The master plan describes the gaps only in general terms: downtown, intensification corridors, district boundaries and older cast iron mains. Its map (Figure 7) isn't searchable.",
+          "source": "Water Master Plan 2025 Amendment, Sections 5.1 and 5.3.2"
+        },
+        {
+          "label": "Our read",
+          "text": "Residents and businesses can't tell whether their street is one of them. A list or map by street would help.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "breaks",
+      "stage": "distribution",
+      "title": "How many watermains break each year?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "19 breaks caused service interruptions in 2024.",
+          "source": "Asset Management Plan 2025, page 47"
+        },
+        {
+          "label": "What's missing",
+          "text": "No multi-year break count or break rate per 100 km is published, and neither the asset plan nor the 2025 annual report gives a 2025 count.",
+          "source": "Asset Management Plan 2025; Water System 2025 Annual Summary Report"
+        },
+        {
+          "label": "Our read",
+          "text": "Break rates are the standard way to track ageing pipe. We're asking for the last ten years.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "lead",
+      "stage": "distribution",
+      "title": "Which streets still have lead service pipes?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "2,182 privately owned lead service lines remain; the target is 1,282 by 2034.",
+          "source": "Asset Management Plan 2025, Table 9"
+        },
+        {
+          "label": "Our read",
+          "text": "That target would still leave about 1,300 lead lines in place. We're asking where they are and how owners are told.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "pump-count",
+      "stage": "distribution",
+      "title": "How many pumping stations does Brantford have?",
+      "status": "minor",
+      "rows": [
+        {
+          "label": "One document says",
+          "text": "Master plan: four stand-alone stations plus the high lift station at the plant (five).",
+          "source": "Water Master Plan 2025 Amendment, Sections 4.1 and 4.3"
+        },
+        {
+          "label": "Another says",
+          "text": "Asset management plan: four pump stations. The 2025 annual report lists one booster station.",
+          "source": "Asset Management Plan 2025, Table 5; Water System 2025 Annual Summary Report, Table 10"
+        },
+        {
+          "label": "Our read",
+          "text": "Probably a difference in what each document counts, not a real conflict.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "downtown-cost",
+      "stage": "distribution",
+      "title": "What does Downtown Revitalization Phase 1 cost?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "Progress figures (550 m watermain, 970 m sanitary, 320 m storm) and funding partners, but no dollar figures.",
+          "source": "City of Brantford weekly update, December 14 to 18, 2026"
+        },
+        {
+          "label": "What's missing",
+          "text": "The contract value and the amount spent so far.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "ici-split",
+      "stage": "use",
+      "title": "How much water goes to homes, and how much to businesses?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "One combined planning rate of 270 litres per person or job per day.",
+          "source": "Water Master Plan 2025 Amendment, Table 1"
+        },
+        {
+          "label": "What's missing",
+          "text": "Actual metered use by residential and by industrial, commercial and institutional customers.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    },
+    {
+      "id": "staff-costs",
+      "stage": "general",
+      "title": "What does it cost to staff and run each part of the system?",
+      "status": "open",
+      "rows": [
+        {
+          "label": "What's published",
+          "text": "Operating costs for the water system as a whole, in the March 2022 Water Financial Plan.",
+          "source": "Water Financial Plan (Hemson, March 2022)"
+        },
+        {
+          "label": "What's missing",
+          "text": "Staffing and operating costs by facility: treatment, storage, pumping and distribution.",
+          "source": null
+        }
+      ],
+      "sent": null,
+      "answer": null
+    }
+  ]
+}
